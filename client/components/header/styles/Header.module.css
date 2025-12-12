@@ -1,0 +1,94 @@
+.header {
+  height: 60px;
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow:
+    0px 0.681695px 2.04509px -1px rgba(0, 0, 0, 0.06),
+    0px 1.85644px 5.56931px -2px rgba(0, 0, 0, 0.06),
+    0px 4.07607px 12.2282px -3px rgba(0, 0, 0, 0.05),
+    0px 9.04793px 27.1438px -4px rgba(0, 0, 0, 0.04);
+  backdrop-filter: blur(2.5px);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.bankHeader {
+  height: 60px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+  background: linear-gradient(0deg, #b69eff 0%, #b69eff 100%), linear-gradient(90deg, #fff -18.21%, #601d77 39.68%, #532095 100%);
+  box-shadow:
+    0 0.682px 2.045px -1px rgba(0, 0, 0, 0.06),
+    0 1.856px 5.569px -2px rgba(0, 0, 0, 0.06),
+    0 4.076px 12.228px -3px rgba(0, 0, 0, 0.05),
+    0 9.048px 27.144px -4px rgba(0, 0, 0, 0.04);
+  backdrop-filter: blur(2.5px);
+}
+
+.navLink {
+  width: 32px;
+  height: 14px;
+  font-weight: 510;
+  font-size: 14px;
+  line-height: 17px;
+  color: #000000;
+}
+
+.bankNavLink {
+  width: 32px;
+  height: 14px;
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 510;
+  line-height: 22.4px;
+}
+
+.actionButton {
+  border: 1px solid #ebebeb;
+  outline: 1px solid #ebebeb;
+  outline-offset: -1px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 18px;
+  padding-right: 18px;
+  background: rgba(0, 0, 0, 0.02);
+  box-shadow:
+    7px 7px 4px rgba(148, 148, 148, 0.02),
+    4px 4px 3px rgba(148, 148, 148, 0.07),
+    2px 2px 2px rgba(148, 148, 148, 0.11),
+    0px 0px 1px rgba(148, 148, 148, 0.13);
+  border-radius: 36px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: #000000;
+}
+
+.bankActionButton {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 18px;
+  padding-right: 18px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  border-radius: 36px;
+  border: 1px solid #ebebeb;
+  background: rgba(0, 0, 0, 0.02);
+  box-shadow:
+    10px 12px 4px 0 rgba(255, 255, 255, 0.01) inset,
+    6px 7px 4px 0 rgba(255, 255, 255, 0.08) inset,
+    4px 4px 3px 0 rgba(255, 255, 255, 0.27) inset,
+    2px 2px 2px 0 rgba(255, 255, 255, 0.45) inset,
+    0 0 1px 0 rgba(255, 255, 255, 0.52) inset;
+  color: #000;
+}
+
+.mobileNavLink {
+  font-weight: 510;
+  font-size: 14px;
+  line-height: 17px;
+}

@@ -1,0 +1,66 @@
+.webinarCard {
+  width: 350px;
+  height: 170px;
+  border-radius: 20.679px;
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 8.616px 34.466px -8.616px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(6.893141746520996px);
+  border-top: 3.447px solid;
+  border-right: 0.862px solid;
+  border-bottom: 0.862px solid;
+  border-left: 0.862px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 16px;
+}
+
+.purple {
+  border-color: #E9D5FF;
+}
+
+.blue {
+  border-color: #BAE6FD;
+}
+
+.green {
+  border-color: #C1E1C1;
+}
+
+.iconContainer {
+  flex-shrink: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.webinarTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 17.233px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24.126px; /* 140% */
+  margin: 0;
+}
+
+.webinarBadge {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 10.34px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 133.333% */
+  text-transform: uppercase;
+  border-radius: 8615.564px;
+  background: #F3F4F6;
+  padding: 4px 8px;
+  display: inline-block;
+  width: fit-content;
+}
+

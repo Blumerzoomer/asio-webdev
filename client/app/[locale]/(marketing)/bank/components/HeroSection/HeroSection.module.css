@@ -1,0 +1,199 @@
+/* src/app/bank/hero/HeroSection.module.css */
+
+.heroSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 46px 0px;
+  background-color: #000;
+}
+
+.heroContainer {
+  position: relative;
+  width: 1130px;
+  min-height: 909px;
+  border-radius: 40px;
+  background-image: url("../../image/HeroBackground.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px;
+  overflow: hidden;
+}
+
+.heroArrows {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.heroContent {
+  z-index: 10;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 41px;
+  position: relative;
+}
+
+.heroTitle {
+  color: #fff;
+  text-align: center;
+  font-family: "SF Pro", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  max-width: 943px;
+}
+
+.heroSpan {
+  background: linear-gradient(270deg, rgba(129, 90, 255, 1), rgba(208, 122, 255, 1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.heroSubtitle {
+  color: #fff;
+  text-align: center;
+  font-family: "SF Pro", sans-serif;
+  font-size: 39px;
+  font-weight: 400;
+}
+
+.heroParagraph {
+  color: #fff;
+  text-align: center;
+  font-family: "SF Pro", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  max-width: 420px;
+}
+
+.heroButton {
+  color: #fff;
+  font-family: "SF Pro", sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: -0.46px;
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 39px;
+  min-width: 180px;
+
+  border-radius: 100px;
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.4),
+    0 4px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 0 90.4px rgba(255, 255, 255, 0.34)) drop-shadow(0 0 76.9px rgba(255, 255, 255, 0.16));
+}
+
+.heroButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(-50%) translateY(-2px);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.6),
+    0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.dashboardImage {
+  margin-top: 55px;
+  mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  border-radius: 26px;
+  border: 12.5px solid rgba(255, 255, 255, 0.49);
+  border-top: 9px solid rgba(255, 255, 255, 0.49);
+  background: rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(123px);
+  z-index: 5;
+}
+
+.imgMobileOnly {
+  display: none;
+}
+
+@media (max-width: 425px) {
+  .heroSection {
+    margin: 35px 0 37px 0;
+  }
+  .heroContainer {
+    width: 100%;
+    min-height: 696px;
+    border-radius: 55px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-image: url("../../image/herobackgroundmobile.png");
+  }
+
+  .heroContent {
+    gap: 24px;
+  }
+  .heroTitle {
+    font-size: 34px;
+    line-height: 1.1;
+    letter-spacing: -0.428px;
+    max-width: 306px;
+  }
+  .heroSubtitle {
+    font-size: 22px;
+    margin-top: 11px;
+    max-width: 246px;
+  }
+  .heroParagraph {
+    font-size: 14px;
+    max-width: 264px;
+  }
+
+  .heroButton {
+    font-size: 17px;
+    padding: 10px 17px;
+    min-width: 186px;
+    bottom: 60px;
+  }
+
+  .dashboardImage {
+    display: none;
+  }
+
+  .imgMobileOnly {
+    display: block;
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    margin-top: 83px;
+    border-radius: 12px;
+    border: 6px solid rgba(255, 255, 255, 0.49);
+    border-top: 4px solid rgba(255, 255, 255, 0.49);
+    background: rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(123px);
+    max-width: 320px;
+    height: auto;
+  }
+}

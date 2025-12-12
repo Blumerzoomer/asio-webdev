@@ -1,0 +1,107 @@
+.pastWebinarCard {
+  width: 350px;
+  height: 312px;
+  border-radius: 14px;
+  background: #FFF;
+  box-shadow: -26.626px -34.356px 12.025px 0 rgba(24, 45, 78, 0.00) inset, -17.178px -22.332px 11.166px 0 rgba(24, 45, 78, 0.01) inset, -9.448px -12.025px 9.448px 0 rgba(24, 45, 78, 0.03) inset, -4.295px -5.153px 6.871px 0 rgba(24, 45, 78, 0.06) inset, -0.859px -1.718px 3.436px 0 rgba(24, 45, 78, 0.07) inset, 87.609px 134.848px 44.663px 0 rgba(27, 38, 70, 0.00), 55.829px 85.891px 41.228px 0 rgba(27, 38, 70, 0.01), 31.78px 48.099px 34.356px 0 rgba(27, 38, 70, 0.05), 13.743px 21.473px 25.767px 0 rgba(27, 38, 70, 0.09), 3.436px 5.153px 13.743px 0 rgba(27, 38, 70, 0.10);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.videoPreview {
+  height: 200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.freeAccessPreview {
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(45deg, #F3F4F6 0%, #F9FAFB 100%);
+}
+
+.membersOnlyPreview {
+  border-radius: 16px 16px 0 0;
+  background: rgba(0, 0, 0, 0.40);
+  backdrop-filter: blur(1.723285436630249px);
+}
+
+.playButton {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.playButton:hover {
+  transform: scale(1.05);
+}
+
+.lockIconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardContent {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.freeAccessLabel {
+  color: #15803D;
+  font-family: "SF Pro";
+  font-size: 10.34px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 133.333% */
+  letter-spacing: 0.258px;
+  text-transform: uppercase;
+  margin: 0;
+  padding: 0;
+}
+
+.membersOnlyLabel {
+  color: #8B5CF6;
+  font-family: "SF Pro";
+  font-size: 10.34px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 133.333% */
+  letter-spacing: 0.258px;
+  text-transform: uppercase;
+  margin: 0;
+  padding: 0;
+}
+
+.cardTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 15.51px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 19.387px; /* 125% */
+  margin: 0;
+  padding: 0;
+}
+
+.cardDescription {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 12.063px;
+  font-style: normal;
+  font-weight: 510;
+  line-height: 17.233px; /* 142.857% */
+  margin: 0;
+  padding: 0;
+}
+

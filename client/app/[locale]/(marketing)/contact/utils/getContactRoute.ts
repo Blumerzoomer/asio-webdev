@@ -1,0 +1,13 @@
+import { ROUTES } from "@/constants/routes";
+
+const ROUTE_MAP: Record<string, string> = {
+  CONTACT_SALES_INQUIRIES: ROUTES.CONTACT.SALES_INQUIRIES,
+  CONTACT_CUSTOMER_SUPPORT: ROUTES.CONTACT.CUSTOMER_SUPPORT,
+  CONTACT_MEDIA_PR: ROUTES.CONTACT.MEDIA_PR,
+  CONTACT_OFFICE_LOCATIONS: ROUTES.CONTACT.OFFICE_LOCATIONS,
+};
+
+export function getContactRoute(routeKey: string): string {
+  return ROUTE_MAP[routeKey] || ROUTES.CONTACT.BASE;
+}
+

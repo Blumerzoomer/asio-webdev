@@ -1,0 +1,65 @@
+.faqWrapper {
+  width: 100%;
+  max-width: 1068.36px;
+  margin: 55px auto 60px auto;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.faqTitle {
+  font-weight: 400;
+  font-size: 49px;
+  line-height: 69px;
+  letter-spacing: -1.96px;
+  color: #000000;
+  margin: 0 0 40px 0;
+  text-align: center;
+}
+
+.faqSection {
+  width: 100%;
+  padding: 80px 40px 50px 40px;
+  background: linear-gradient(103.66deg, #ffffff -17.53%, #ededf9 139.9%);
+  border: 1px solid #e6e7e8;
+  border-radius: 20px;
+  box-shadow: 10px 11px 21px -4px rgba(0, 0, 0, 0.75);
+}
+
+.faqContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.bankSection {
+  width: 100%;
+  padding: 80px 40px 50px 40px;
+  border-radius: 20px;
+  box-shadow: 10px 11px 21px -4px rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.2); 
+}
+
+.bankTitle {
+  font-weight: 400;
+  font-size: 49px;
+  line-height: 69px;
+  letter-spacing: -1.96px;
+  color: #FFFFFF;
+  margin: 0 0 40px 0;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .faqWrapper {
+    margin: 55px auto 40px auto;
+  }
+
+  .faqSection, .bankSection {
+    padding: 40px 30px;
+  }
+
+  .faqTitle, .bankTitle {
+    font-size: 36px;
+    line-height: 48px;
+    margin-bottom: 30px;
+  }
+}

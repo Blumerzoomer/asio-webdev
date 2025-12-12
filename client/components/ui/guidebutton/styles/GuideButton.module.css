@@ -1,0 +1,43 @@
+.guideButton {
+  width: 214px;
+  height: 50px;
+  border-radius: 9999px;
+  border: 1px solid #F1F5F9;
+  background: #FFF;
+  box-shadow: 
+    -31px -40px 14px 0 rgba(24, 45, 78, 0.00) inset,
+    -20px -26px 13px 0 rgba(24, 45, 78, 0.01) inset,
+    -11px -14px 11px 0 rgba(24, 45, 78, 0.03) inset,
+    -5px -6px 8px 0 rgba(24, 45, 78, 0.06) inset,
+    -1px -2px 4px 0 rgba(24, 45, 78, 0.07) inset,
+    51px 52px 20px 0 rgba(24, 31, 84, 0.00),
+    33px 33px 19px 0 rgba(24, 31, 84, 0.01),
+    18px 19px 16px 0 rgba(24, 31, 84, 0.05),
+    8px 8px 12px 0 rgba(24, 31, 84, 0.09),
+    2px 2px 6px 0 rgba(24, 31, 84, 0.10);
+  color: #334155;
+  text-align: center;
+  font-family: "SF Pro", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.guideButton:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .guideButton {
+    width: 100%;
+    max-width: 214px;
+  }
+}
+
+
+
+

@@ -1,0 +1,625 @@
+.section {
+  max-width: 910px;
+  margin: 0 auto;
+  margin-top: 56px;
+}
+
+.innerSection {
+  width: 100%;
+  border-radius: 29px;
+  padding: 16px 18px;
+}
+
+.moneyMachineSection {
+  border: 1.03068px solid #DBEAFE;
+  padding: 20px;
+}
+
+.bundleSection {
+  border: 1.03068px solid #DBEAFE;
+  padding: 20px;
+}
+
+.innerDiv {
+  width: 100%;
+  border-radius: 29px;
+  padding: 50px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 13px;
+  width: fit-content;
+  white-space: nowrap;
+}
+
+.badgeText {
+  font-family: "SF Pro", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.featuresList {
+  display: flex;
+  gap: 32px;
+}
+
+.featuresListFullGrowth {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .innerDiv {
+    font-size: 0.85em;
+  }
+  
+  .innerDiv h1 {
+    font-size: 42px !important;
+    line-height: 42px !important;
+  }
+  
+  .innerDiv p {
+    font-size: 15px !important;
+    line-height: 24px !important;
+  }
+  
+  .badge {
+    padding: 4px 6px;
+    gap: 3px;
+    flex-wrap: wrap;
+    max-width: 100%;
+    white-space: normal;
+  }
+  
+  .badge > div {
+    flex-shrink: 0;
+  }
+  
+  .badge img {
+    width: 7px !important;
+    height: 7px !important;
+  }
+  
+  .badgeText {
+    font-size: 8px !important;
+    line-height: 11px !important;
+    letter-spacing: 0.3px !important;
+    word-break: break-word;
+    white-space: normal;
+  }
+  
+  .badge > div:first-child {
+    gap: 2px !important;
+  }
+  
+  .featuresList {
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+  }
+  
+  .featuresList li {
+    text-align: center;
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  .featuresList span {
+    font-size: 20px !important;
+    line-height: 28px !important;
+  }
+  
+  .featuresList p {
+    font-size: 12px !important;
+    line-height: 18px !important;
+  }
+  
+  .imagesSection .imageContainer,
+  .imagesSection .moneyMachineImageContainer,
+  .imagesSection .goViralImageContainer,
+  .imagesSection .showtimeImageContainer {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .imagesSection .imageContainer img,
+  .imagesSection .moneyMachineImageContainer img,
+  .imagesSection .goViralImageContainer img,
+  .imagesSection .showtimeImageContainer img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+  }
+  
+  .imagesSection .bundleImageContainer .bundleIconsContainer {
+    gap: 10px;
+  }
+  
+  .bundleIconsContainer {
+    gap: 10px !important;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .bundleIconsContainer .imageContainer,
+  .bundleIconsContainer .moneyMachineImageContainer,
+  .bundleIconsContainer .goViralImageContainer,
+  .bundleIconsContainer .showtimeImageContainer {
+    max-width: 100px !important;
+    width: 100px !important;
+    height: auto !important;
+    min-height: 60px;
+  }
+  
+  .bundleIconsContainer .imageContainer img,
+  .bundleIconsContainer .moneyMachineImageContainer img,
+  .bundleIconsContainer .goViralImageContainer img,
+  .bundleIconsContainer .showtimeImageContainer img {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100px !important;
+    object-fit: contain;
+  }
+  
+  .bundleIcons3 {
+    flex-direction: row !important;
+    gap: 8px !important;
+  }
+  
+  .bundleIcons3 > div {
+    margin-left: 0 !important;
+  }
+}
+
+.imagesSection {
+  padding: 20px;
+  border-radius: 29px;
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+  justify-content: space-between;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+  margin-top: 81px;
+}
+
+@media (max-width: 750px) {
+  .imagesSection {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .imagesSection .imageContainer,
+  .imagesSection .moneyMachineImageContainer,
+  .imagesSection .goViralImageContainer,
+  .imagesSection .showtimeImageContainer,
+  .imagesSection .bundleImageContainer {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    aspect-ratio: 380 / 410;
+    min-width: 0;
+  }
+  
+  .imagesSection .imageContainer img,
+  .imagesSection .moneyMachineImageContainer img,
+  .imagesSection .goViralImageContainer img,
+  .imagesSection .showtimeImageContainer img,
+  .imagesSection .bundleImageContainer img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+  
+  .imagesSection .bundleImageContainer .bundleIconsContainer {
+    aspect-ratio: 380 / 410;
+    min-height: 410px;
+  }
+}
+
+.lightSpeedImageSection {
+  border: 1.03068px solid #EAF2FF;
+  border-radius: 29px;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+}
+
+.moneyMachineImageSection {
+  border: 1.03068px solid #16A34A24;
+  border-radius: 29px;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+}
+
+.goViralImageSection {
+  border: 1.03068px solid #EAF2FF;
+  border-radius: 29px;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+}
+
+.showtimeImageSection {
+  border: 1.03068px solid #EAF2FF;
+  border-radius: 29px;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+}
+
+.messagingBundleImageSection {
+  border: 1.03068px solid #EAF2FF;
+  border-radius: 29px;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+  background: linear-gradient(135deg, #F0F4FF 0%, #F8F5FF 100%);
+}
+
+.fullGrowthBundleImageSection {
+  border: 1.03068px solid #EAF2FF;
+  border-radius: 29px;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+  background: linear-gradient(135deg, #F0F4FF 0%, #F8F5FF 100%);
+}
+
+.miniProgramsImageSection {
+  border: 1.03068px solid #EAF2FF;
+  border-radius: 29px;
+  box-shadow: 0px 12.3682px 50.5034px rgba(59, 130, 246, 0.08);
+  background: linear-gradient(135deg, #F0F4FF 0%, #F8F5FF 100%);
+}
+
+.infoDiv {
+  display: flex;
+  align-items: stretch;
+}
+
+.ctaButton {
+  width: 340px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: "SF Pro", sans-serif;
+  font-weight: 700;
+  font-size: 21.588px;
+  line-height: 32px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.lightSpeedButton {
+  filter: drop-shadow(0px 8.92131px 17.5403px rgba(130, 184, 255, 0.39));
+  background: #7EB5FF;
+  box-shadow: inset -13.4925px -124.131px 35.0806px rgba(255, 255, 255, 0.01), 
+              inset -8.09552px -79.6059px 32.3821px rgba(255, 255, 255, 0.08), 
+              inset -5.39701px -44.5253px 26.985px rgba(255, 255, 255, 0.27), 
+              inset -2.6985px -20.2388px 20.2388px rgba(255, 255, 255, 0.46), 
+              inset 0px -5.39701px 10.794px rgba(255, 255, 255, 0.54);
+  border-radius: 288.74px;
+}
+
+.moneyMachineButton {
+  filter: drop-shadow(0px 17.695px 17.695px rgba(69, 195, 112, 0.17)) 
+          drop-shadow(-8.16692px 63.9742px 25.8619px rgba(135, 82, 142, 0.02)) 
+          drop-shadow(-4.08346px 35.39px 21.7785px rgba(135, 82, 142, 0.05)) 
+          drop-shadow(-1.36115px 16.3338px 16.3338px rgba(135, 82, 142, 0.09)) 
+          drop-shadow(0px 4.08346px 9.52807px rgba(69, 195, 112, 0.1));
+  background: #45C370;
+  box-shadow: inset -13.4925px -124.131px 35.0806px rgba(255, 255, 255, 0.01), 
+              inset -8.09552px -79.6059px 32.3821px rgba(255, 255, 255, 0.08), 
+              inset -5.39701px -44.5253px 26.985px rgba(255, 255, 255, 0.27), 
+              inset -2.6985px -20.2388px 20.2388px rgba(255, 255, 255, 0.46), 
+              inset 0px -5.39701px 10.794px rgba(255, 255, 255, 0.54);
+  border-radius: 288.74px;
+}
+
+.goViralButton {
+  background: rgba(218, 218, 218, 0.05);
+  box-shadow: inset 0px 26.985px 8.09552px rgba(255, 255, 255, 0.01), 
+              inset 0px 17.5403px 6.74626px rgba(255, 255, 255, 0.07), 
+              inset 0px 9.44477px 5.39701px rgba(255, 255, 255, 0.23), 
+              inset 0px 4.04776px 4.04776px rgba(255, 255, 255, 0.4), 
+              inset 0px 1.34925px 2.6985px rgba(255, 255, 255, 0.46);
+  border-radius: 288.74px;
+}
+
+.showtimeButton {
+  background: rgba(218, 218, 218, 0.05);
+  box-shadow: inset 0px 26.985px 8.09552px rgba(255, 255, 255, 0.01), 
+              inset 0px 17.5403px 6.74626px rgba(255, 255, 255, 0.07), 
+              inset 0px 9.44477px 5.39701px rgba(255, 255, 255, 0.23), 
+              inset 0px 4.04776px 4.04776px rgba(255, 255, 255, 0.4), 
+              inset 0px 1.34925px 2.6985px rgba(255, 255, 255, 0.46);
+  border-radius: 288.74px;
+}
+
+.imageContainer {
+  width: 380px;
+  height: 410px;
+  border: 1.03068px solid #DBEAFE;
+  box-shadow: inset 0px 0px 120px rgba(0, 0, 0, 0.2),    
+              inset 0px -11px 30.4px rgba(255, 255, 255, 0.74),
+              inset 0px -28px 99.6px #2685FF,
+              0px 12.3682px 37.1045px rgba(0, 36, 94, 0.08);
+  border-radius: 41.2273px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  padding: 20px;
+}
+
+.bundleIconsContainer .imageContainer,
+.bundleIconsContainer .moneyMachineImageContainer,
+.bundleIconsContainer .goViralImageContainer,
+.bundleIconsContainer .showtimeImageContainer {
+  width: 400px;
+  height: 200px;
+  max-width: 400px;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.moneyMachineImageContainer {
+  width: 380px;
+  height: 410px;
+  border: 1.03068px solid #DBEAFE;
+  box-shadow: inset 0px -11px 30.4px rgba(255, 255, 255, 0.74), 
+              inset 0px -28px 99.6px #2FCD1B;
+  border-radius: 41.2273px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  padding: 20px;
+}
+
+.moneyMachineImageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.goViralImageContainer {
+  width: 380px;
+  height: 410px;
+  border: 1.03068px solid #DBEAFE;
+  box-shadow: inset 0px -19px 73.4px rgba(255, 1, 160, 0.88),
+              0px 12.3682px 37.1045px rgba(0, 36, 94, 0.08);
+  filter: drop-shadow(0px 27.2231px 68.0577px rgba(255, 130, 76, 0.15));
+  border-radius: 41.2273px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  padding: 20px;
+}
+
+.goViralImageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.showtimeImageContainer {
+  width: 380px;
+  height: 410px;
+  border: 1.03068px solid #DBEAFE;
+  box-shadow: inset -22px 23px 53.5px -15px #66C9CE, 
+              inset 22px -25px 61px -15px rgba(244, 51, 103, 0.97);
+  border-radius: 41.2273px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  padding: 20px;
+}
+
+.showtimeImageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bundleImageContainer {
+  width: 380px;
+  height: 410px;
+  border: 1.03068px solid #DBEAFE;
+  box-shadow: inset 0px 0px 120px rgba(0, 0, 0, 0.2),    
+              inset 0px -11px 30.4px rgba(255, 255, 255, 0.74),
+              inset 0px -28px 99.6px #2685FF,
+              0px 12.3682px 37.1045px rgba(0, 36, 94, 0.08);
+  border-radius: 41.2273px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  padding: 20px;
+}
+
+.bundleImageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bundleIconsContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100%;
+}
+
+/* Horizontal layout for 2 icons */
+.bundleIcons2 {
+  flex-direction: row;
+}
+
+.bundleIcons2 > div:nth-child(2) {
+  z-index: 1;
+  margin-left: -15px;
+}
+
+/* Vertical layout for 3 icons */
+.bundleIcons3 {
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bundleIcons3 > div {
+  margin-left: 0 !important;
+}
+
+@media (max-width: 750px) {
+  .bundleIconsContainer {
+    gap: 15px;
+  }
+  
+  .bundleIconsContainer > div {
+    margin-left: 0 !important;
+  }
+  
+  .bundleIconsContainer .imageContainer,
+  .bundleIconsContainer .moneyMachineImageContainer,
+  .bundleIconsContainer .goViralImageContainer,
+  .bundleIconsContainer .showtimeImageContainer {
+    width: 200px !important;
+    height: auto !important;
+    max-width: 200px !important;
+  }
+  
+  .bundleIconsContainer .imageContainer img,
+  .bundleIconsContainer .moneyMachineImageContainer img,
+  .bundleIconsContainer .goViralImageContainer img,
+  .bundleIconsContainer .showtimeImageContainer img {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 200px !important;
+  }
+  
+  .bundleIcons3 {
+    flex-direction: row !important;
+    gap: 10px !important;
+  }
+}
+
+.thirdSection {
+  margin-top: 81px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+  width: 100%;
+}
+
+@media (max-width: 750px) {
+  .thirdSection {
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .benefitsGrid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+}
+
+.fourthSection {
+  width: 100%;
+  min-height: 310px;
+  background: linear-gradient(to bottom right, #FFFFFF, #F3F9FF, #FFFFFF);
+  border: 1px solid #F1F5F9;
+  box-shadow: 15.5613px 33.3456px 74.0272px rgba(0, 0, 0, 0.11),
+              0px 1.11152px 2.22304px rgba(0, 0, 0, 0.05);
+  border-radius: 44.4608px;
+  margin-top: 81px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.perfectForList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 380px;
+  margin-top: 24px;
+  list-style: none;
+  padding: 0;
+  align-items: center;
+}
+
+.perfectForItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 380px;
+  overflow: hidden;
+}
+
+.iconContainer {
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+}
+
+.textContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  word-wrap: break-word;
+}
+
+@media (max-width: 750px) {
+  .fourthSection {
+    min-height: 310px;
+    padding: 20px;
+  }
+  
+  .perfectForList {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .perfectForList li {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .perfectForList h5,
+  .perfectForList p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+}
+
+.loremText {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+}
+
+

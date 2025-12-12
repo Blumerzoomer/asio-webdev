@@ -1,0 +1,63 @@
+.progressBar {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 18px;
+  color: #1e2024;
+  flex: 1;
+}
+
+.value {
+  font-weight: 600;
+  font-size: 18px;
+  color: #1e2024;
+}
+
+.barContainer {
+  width: 100%;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.barFill {
+  height: 100%;
+  background: linear-gradient(90deg, #6ba3ff 0%, #4a8fff 100%);
+  border-radius: 20px;
+  transition: width 0.1s linear;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 15px;
+  position: relative;
+}
+
+.percentage {
+  font-weight: 600;
+  font-size: 14px;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+

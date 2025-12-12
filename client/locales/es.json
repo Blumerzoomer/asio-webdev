@@ -1,0 +1,1732 @@
+{
+  "homepage": {
+    "banner": "Oferta exclusiva para México: vibra con tu negocio y escala gratis",
+    "hero": {
+      "title1": "Vibra",
+      "title2": "con IA.",
+      "title3": "Crece",
+      "title4": "con Asio.",
+      "subtitle1": "Escala tu negocio con Asio OS",
+      "subtitle2": "Panel de Marketing con IA",
+      "cta": "Abre tu cuenta gratuita"
+    },
+    "vibe": {
+      "title": "Asio",
+      "titleHighlight": "Vibe",
+      "subtitle": "Tu socio de crecimiento con IA",
+      "featureTitle": "Gestiona anuncios en línea sin esfuerzo.",
+      "featureDescription": "Crea, lanza y optimiza campañas publicitarias con inteligencia artificial."
+    },
+    "dashboard": {
+      "getSmarter": "Hazte más inteligente con cada resultado.",
+      "newLead": "Nuevo Lead",
+      "inProgress": "En Progreso",
+      "sales": "Ventas",
+      "turnLeads": "Convierte leads en clientes con tu CRM de IA.",
+      "earnCashback": "Gana reembolsos y expande tu línea de crédito mientras escalas tu negocio.",
+      "earnCashbackMobile": "Gana reembolsos y\nexpande tu línea de crédito mientras\nescalas tu negocio."
+    },
+    "community": {
+      "title": "Nuestra Comunidad de",
+      "titleHighlight": "Constructores",
+      "subtitle": "Únete al Movimiento de Marketing Vibe y gana reembolsos mientras haces crecer tu negocio.",
+      "footer": "Aplica IA a tu marketing hoy, y",
+      "footerHighlight": "dispara tu crecimiento mañana."
+    },
+    "engine": {
+      "title": "Construye tu Propio",
+      "titleHighlight": "Motor de Marketing",
+      "titleEnd": "para Escalar",
+      "subtitle": "Vibra hacia el crecimiento con el Panel de IA de Asio - Diseñado para convertir tu negocio en una máquina escalable.",
+      "step1Title": "Dile a Asio qué vendes.",
+      "step1Subtitle": "Eso es todo — sin configuración técnica, sin jerga de marketing.",
+      "step2Title": "Asio Vibe crea y lanza tus campañas.",
+      "step2Subtitle": "La IA diseña, escribe y ejecuta tus anuncios en todas las plataformas para atraer clientes potenciales calificados, que fluyen directamente a tu CRM - listos para cerrar.",
+      "step3Title": "Gana mientras creces.",
+      "step3Subtitle": "Obtén reembolsos y expande tu línea de crédito a través de Asio Bank — tu socio de crecimiento."
+
+    },
+    "bank": {
+      "title": "ASIO",
+      "titleHighlight": "BANK",
+      "subtitle": "Tu Socio de Crecimiento en los Negocios",
+      "description1": "Ya sea que estés comenzando o ya escalando, ",
+      "description1Highlight": "Asio Wallet",
+      "description1End": " recompensa la acción, impulsa el impulso y te ayuda a escalar más rápido.",
+      "description2": "Gana reembolsos y expande tu línea de crédito alcanzando hitos, contribuyendo a la comunidad y haciendo crecer tus campañas.",
+      "finalText": "Cuanto más te involucres, más créditos desbloqueas: alimentando un ciclo de crecimiento que se compone con el tiempo.",
+      "button": "Únete a la Lista de Espera",
+      "moreTitlePrefix": "Más que una",
+      "moreTitleHighlight": "Cuenta",
+      "moreTitleSuffix": "bancaria",
+      "moreSubtitle": "Es una billetera en línea moderna creada para emprendedores, freelancers y dueños de negocios.",
+      "cardTitle": "Impulsa tu Crecimiento",
+      "walletBalanceLabel": "Saldo de Billetera",
+      "walletBalanceValue": "2,450 ASIO",
+      "featureThresholdsTitle": "Umbrales y Hitos",
+      "featureThresholdsText": "Umbrales de gasto en anuncios y hitos de lanzamiento de campañas.",
+      "featureGrowthTitle": "Objetivos de Crecimiento",
+      "featureGrowthText": "Crecimiento en generación de leads y alcance de metas de ventas.",
+      "featureMasteryTitle": "ASIO Mastery",
+      "featureMasteryText": "Desbloquea niveles de membresía con actividad constante.",
+      "bottomText": "Cuanto más constante seas, más desbloqueas.",
+      "numbersTitle": "Conoce tus números",
+      "numbersText": "Administra gastos, ve costo por lead, por reunión, por compra.",
+      "decisionsTitle": "Toma mejores decisiones",
+      "decisionsText": "Visibilidad completa de tu actividad financiera.",
+      "earnTitle": "Gana mientras creces",
+      "earnText": "Desbloquea niveles de membresía con actividad constante.",
+      "cardSectionTitlePrefix": "ASIO",
+      "cardSectionTitleHighlight": "Card",
+      "cardSectionSubtitle": "Línea de Crédito para Crecer",
+      "comingSoon": "Próximamente"
+
+    }
+  },
+  "vibe": {
+    "hero": {
+      "title1": "Ejecuta anuncios.",
+      "title2": "Rastrea resultados.",
+      "title3": "Haz crecer tu negocio.",
+      "subtitle": "Todo con Asio Vibe AI Marketing.",
+      "cta": "Comenzar Gratis"
+    },
+    "magic": {
+      "titleHighlight": "Vibe",
+      "titleSuffix": "Funciona Como Magia"
+    },
+    "integration": {
+      "sectionTitle": "Integración e Inteligencia",
+      "sectionSubtitle": "Tu ecosistema de marketing, unificado y optimizado.",
+      "connectedTitle": "Conectado con lo que Importa",
+      "connectedDescription": "ASIO se integra con Meta y otros socios clave, dándote visibilidad completa de tu marketing en un solo lugar.",
+      "optimizingTitle": "Inteligencia en Optimización",
+      "optimizingDescription": "Vibe se adapta a medida que creces.",
+      "targetsTitle": "Objetivos Asegurados",
+      "targetsDescription": "¿Cerca de tus metas? Redobla esfuerzos.",
+      "alertsTitle": "Alertas",
+      "alertsDescription": "¿Campaña con bajo rendimiento? Te avisa y sugiere correcciones.",
+      "strategyTitle": "Arquitecto de Estrategia",
+      "strategyDescription": "¿Ventas demoradas? Vibe recomienda estrategias o crea una campaña nueva para probar."
+    },
+    "control": {
+      "title": "Siempre Tienes el Control",
+      "description": "Cada recomendación ocurre con tu aprobación. Vibe es tu copiloto, no tu reemplazo."
+    },
+    "who": {
+      "title": "Para Quién Es",
+      "cards": [
+        { "title": "Agentes", "description": "Agentes inmobiliarios, de seguros y de viajes." },
+        { "title": "Creadores", "description": "Coaches, consultores y creadores de cursos." },
+        { "title": "Negocios Locales", "description": "Gimnasios, spas, clínicas, salones." },
+        { "title": "Startups", "description": "Equipos ligeros listos para crecer rápido." }
+      ]
+    },
+    "footer": {
+      "titlePrefix": "ASIO",
+      "titleHighlight": "Vibe",
+      "subtitle": "Escala con Marketing de IA",
+      "description": "Es tu motor de crecimiento para escalar más inteligente, rápido y con visibilidad total. ¿Listo para llevar tu marketing al siguiente nivel?",
+      "cta": "Únete a la Lista de Espera"
+    },
+    "timeline": {
+      "steps": [
+        {
+          "number": "01",
+          "title": "Crea Tu Perfil de Negocio",
+          "description": "Cuéntale a Vibe sobre tu negocio y nuestra IA crea un plan de marketing personalizado.",
+          "icon": "/images/icons/checkicon.svg",
+          "position": "left"
+        },
+        {
+          "number": "02",
+          "title": "Lanza Anuncios Más Inteligentes",
+          "description": "Despliega campañas optimizadas por IA en Meta con un solo clic.",
+          "icon": "/images/icons/arrow.svg",
+          "position": "right"
+        },
+        {
+          "number": "03",
+          "title": "Rastrea Resultados en Tiempo Real",
+          "description": "Monitorea el rendimiento en nuestro panel en vivo y obtén insights inteligentes.",
+          "icon": "/images/icons/checkicon.svg",
+          "position": "left"
+        },
+        {
+          "number": "04",
+          "title": "Crece con Créditos ASIO",
+          "description": "Utiliza créditos flexibles para escalar tus esfuerzos de marketing bajo demanda.",
+          "icon": "/images/icons/checkicon.svg",
+          "position": "right"
+        },
+        {
+          "number": "05",
+          "title": "Gestiona Leads en Tu CRM",
+          "description": "Administra nuevos clientes sin problemas dentro del ecosistema integrado de ASIO.",
+          "icon": "/images/icons/checkicon.svg",
+          "position": "left"
+        }
+      ]
+    }
+  },
+  "mastery": {
+    "hero": {
+      "title": "Aprende a escalar con marketing conversacional impulsado por IA",
+      "subtitle": "No más agencias costosas. No más marketing sin sentido.",
+      "description": "Apréndelo tú mismo y toma el control total de tu crecimiento."
+    },
+    "programs": {
+      "lightspeed": {
+        "title": "Light Speed",
+        "price": "$7,999",
+        "heading1": "Desbloquea",
+        "headingHighlight1": "Marketing Conversacional",
+        "heading2": "con Messenger",
+        "description": "Reserva tus primeras citas a la velocidad de la luz con capacitación paso a paso en campañas de Messenger.",
+        "features": ["Configuración de Campaña", "Flujos Automatizados", "Calificación de Leads"],
+        "button": "Comenzar Light Speed"
+      },
+      "moneymachine": {
+        "title": "Money Machine",
+        "price": "$7,999",
+        "heading1": "Convierte cada chat en una",
+        "headingHighlight1": "oportunidad",
+        "description": "Implementa IA dentro de WhatsApp, lanza tu primer embudo y llena tu calendario con reuniones calificadas.",
+        "features": ["Integración de IA", "Arquitectura de Embudo", "Sincronización de Calendario"],
+        "button": "Comenzar Money Machine"
+      },
+      "goviral": {
+        "title": "Go Viral",
+        "price": "$7,999",
+        "heading1": "Multiplica tu presencia",
+        "headingHighlight1": "100x",
+        "headingAfter1": "con Instagram.",
+        "description": "Aprovecha la mensajería de Instagram impulsada por IA para hacer crecer tu audiencia y convertir seguidores en clientes.",
+        "features": ["Configuración de Alcance IA", "DMs Automatizados de IG", "Secuencias de Conversión de Leads"],
+        "button": "Unirse a Lista de Espera"
+      },
+      "chatpro": {
+        "title": "Show time",
+        "price": "$7,999",
+        "heading1": "Desbloquea el poder de",
+        "headingHighlight1": "videochats",
+        "headingAfter1": "dentro de TikTok",
+        "description": "Presenta tu negocio como nunca antes con estrategias profesionales.",
+        "features": ["Dominio de Pitch", "Diseño Visual", "Presencia en Escenario"],
+        "button": "Unirse a Lista de Espera"
+      }
+    },
+    "benefits": {
+      "title": "Lo Que Obtienes",
+      "cards": [
+        {
+          "title": "3 Embudos de Alta Conversión",
+          "description": "Listos para Lanzar en Minutos. Obtén tres embudos completamente optimizados construidos a partir de campañas probadas. Preconfigurados, editables y diseñados para estar en vivo rápidamente."
+        },
+        {
+          "title": "Biblioteca Privada de Anuncios",
+          "description": "Acceso instantáneo a nuestra bóveda interna de plantillas de anuncios, marcos de copia y elementos visuales que han sido probados y demostrados que funcionan."
+        },
+        {
+          "title": "30+ Horas de Capacitación",
+          "description": "Contenido avanzado de marketing con IA que cubre diseño conversacional, Meta Ads, ManyChat, GPT y más. Actualizado cada 3 meses."
+        },
+        {
+          "title": "Dominio de Meta Ads",
+          "description": "8+ Horas de análisis profundo sobre crear, gestionar y escalar Meta Ads que generan tráfico consistente hacia tus embudos."
+        },
+        {
+          "title": "Vía Rápida: 72 Horas",
+          "description": "¿Quieres moverte rápido? Nuestra configuración de Vía Rápida te ayuda a pasar de cero a campañas en vivo en solo 72 horas."
+        },
+        {
+          "title": "Soporte Dedicado",
+          "description": "Webinars semanales en vivo para optimizar embudos, además de ayuda técnica práctica a través de WhatsApp, correo electrónico o soporte directo."
+        },
+        {
+          "title": "Gerente de Cuenta Personal",
+          "description": "Incorporación uno a uno para asegurar que tus embudos de Messenger y automatizaciones estén perfectamente configurados."
+        },
+        {
+          "title": "Reembolso de 500 MXN",
+          "description": "Invierte tus primeros 500 MXN en anuncios, y lo duplicamos —dándote otros 500 MXN para escalar instantáneamente."
+        }
+      ]
+    },
+    "messagingBundleBenefits": {
+      "title": "Lo Que Obtienes",
+      "cards": [
+        {
+          "title": "6 Embudos Listos para Usar",
+          "description": "Embudos de Messenger + WhatsApp diseñados para convertir leads fríos en reuniones reservadas."
+        },
+        {
+          "title": "Biblioteca de IA con Plantillas Probadas",
+          "description": "100+ prompts, scripts y archivos de referencia para acelerar tu flujo de trabajo."
+        },
+        {
+          "title": "60+ Horas de Capacitación",
+          "description": "Lecciones paso a paso que te muestran cómo implementar ambos sistemas sin abrumarte con la tecnología."
+        },
+        {
+          "title": "Plantillas de Mensajes y Flujos",
+          "description": "Secuencias preescritas para que siempre sepas exactamente qué decir para avanzar con los leads."
+        },
+        {
+          "title": "Vía Rápida: 72 Horas",
+          "description": "¿Quieres moverte rápido? Nuestra configuración de Vía Rápida te ayuda a pasar de cero a campañas en vivo en solo 72 horas."
+        },
+        {
+          "title": "Soporte Dedicado",
+          "description": "Acceso directo a expertos que te ayudan a solucionar problemas, optimizar y escalar."
+        },
+        {
+          "title": "Gerente de Cuenta Personal",
+          "description": "Un gerente dedicado que te guía y te mantiene en el camino correcto."
+        },
+        {
+          "title": "Reembolso de $1250 MXN",
+          "description": "Gana reembolsos mensuales basados en tu consistencia e implementación."
+        }
+      ]
+    },
+    "fullGrowthBundleBenefits": {
+      "title": "Lo Que Obtienes",
+      "cards": [
+        {
+          "title": "9 Embudos Listos para Usar",
+          "description": "Tres embudos de alta conversión para cada plataforma: Instagram, WhatsApp y Messenger."
+        },
+        {
+          "title": "Biblioteca de IA con Plantillas Probadas",
+          "description": "100+ prompts, scripts, captions y marcos de mensajería para acelerar tu flujo de trabajo en todos los canales."
+        },
+        {
+          "title": "80+ Horas de Capacitación",
+          "description": "Todas las lecciones de Go Viral + LightSpeed + Money Machine."
+        },
+        {
+          "title": "Plantillas de Mensajes, DM y Chat",
+          "description": "Flujos conversacionales preconstruidos que convierten seguidores fríos y leads en reuniones."
+        },
+        {
+          "title": "Vía Rápida: 72 Horas",
+          "description": "Tu ruta completa de configuración para lanzar cada sistema rápido — incluso si eres principiante."
+        },
+        {
+          "title": "Soporte Dedicado",
+          "description": "Acceso directo a expertos que te ayudan a solucionar problemas, optimizar y escalar."
+        },
+        {
+          "title": "Gerente de Cuenta Personal",
+          "description": "Recompensa mensual de implementación basada en tu actividad y progreso."
+        },
+        {
+          "title": "Reembolso de $2000 MXN",
+          "description": "Recompensa mensual de implementación basada en tu actividad y progreso."
+        }
+      ]
+    },
+    "perfectFor": {
+      "title": "Perfecto Para:",
+      "items": [
+        {
+          "title": "Agentes Inmobiliarios",
+          "description": "Llena tu calendario con citas de compradores y vendedores."
+        },
+        {
+          "title": "Agentes de Seguros",
+          "description": "Convierte conversaciones en reuniones calificadas de pólizas."
+        },
+        {
+          "title": "Consultores y Coaches",
+          "description": "Simplifica las reservas sin interminables llamadas en frío."
+        },
+        {
+          "title": "Proveedores de Servicios",
+          "description": "Cualquiera que prospera con citas reservadas."
+        }
+      ]
+    },
+    "fullGrowthBundlePerfectFor": {
+      "title": "Perfecto Para:",
+      "items": [
+        {
+          "title": "Agentes Inmobiliarios",
+          "description": "Convierte seguidores sociales + chats de WhatsApp + Messenger en citas diarias."
+        },
+        {
+          "title": "Negocios Locales",
+          "description": "Usa 3 canales para atraer leads locales y convertirlos instantáneamente."
+        },
+        {
+          "title": "Consultores y Coaches",
+          "description": "Convierte conversaciones en clientes de alto valor en todas las plataformas."
+        },
+        {
+          "title": "Proveedores de Servicios",
+          "description": "Aumenta la visibilidad, automatiza seguimientos y reserva clientes 24/7."
+        },
+        {
+          "title": "Marcas de E-commerce",
+          "description": "Marcas de e-commerce convirtiendo tráfico de TikTok en ventas diarias."
+        }
+      ]
+    },
+    "testimonials": {
+      "items": [
+        {
+          "name": "Maria Korsgaard",
+          "date": "15/04/2021",
+          "text": "El Fast Track de 72 horas no es broma. Lanzamos nuestra primera campaña el martes y tuvimos 14 citas reservadas para el viernes."
+        },
+        {
+          "name": "John Smith",
+          "date": "22/05/2021",
+          "text": "Este programa transformó mi enfoque del marketing. Las herramientas de IA y las estrategias de automatización son un cambio de juego. ¡Altamente recomendado!"
+        },
+        {
+          "name": "Sarah Johnson",
+          "date": "10/06/2021",
+          "text": "He probado muchos cursos de marketing, pero este se destaca. El enfoque práctico y los ejemplos del mundo real marcaron la diferencia."
+        },
+        {
+          "name": "Michael Chen",
+          "date": "03/07/2021",
+          "text": "La guía paso a paso me ayudó a configurar mi primera campaña exitosa en solo 3 días. ¡El ROI ha sido increíble!"
+        },
+        {
+          "name": "Emily Rodriguez",
+          "date": "18/08/2021",
+          "text": "La mejor inversión que he hecho para mi negocio. El apoyo de la comunidad y las actualizaciones continuas me mantienen a la vanguardia."
+        },
+        {
+          "name": "David Williams",
+          "date": "05/09/2021",
+          "text": "Las funciones de automatización por sí solas me ahorraron más de 20 horas por semana. Ahora puedo concentrarme en hacer crecer mi negocio en lugar de tareas manuales."
+        },
+        {
+          "name": "Lisa Anderson",
+          "date": "12/10/2021",
+          "text": "¡Resultados increíbles! Mi tasa de conversión aumentó un 300% después de implementar las estrategias de este programa."
+        },
+        {
+          "name": "Robert Martinez",
+          "date": "28/10/2021",
+          "text": "Las plantillas de bots de Messenger me ahorraron semanas de tiempo de desarrollo. Todo está tan bien estructurado y fácil de personalizar."
+        },
+        {
+          "name": "Jennifer Lee",
+          "date": "05/11/2021",
+          "text": "Como propietaria de un pequeño negocio, este programa me dio las herramientas para competir con empresas mucho más grandes. ¡Cambio total!"
+        },
+        {
+          "name": "Thomas Brown",
+          "date": "19/11/2021",
+          "text": "Las estrategias de Meta Ads son oro puro. Reduje mi costo por lead en un 65% mientras aumentaba significativamente la calidad."
+        },
+        {
+          "name": "Amanda White",
+          "date": "02/12/2021",
+          "text": "Finalmente, un curso que no solo enseña teoría sino que muestra exactamente cómo implementar todo paso a paso."
+        },
+        {
+          "name": "James Wilson",
+          "date": "15/12/2021",
+          "text": "Los tutoriales de integración de IA son excepcionales. Ahora tengo chatbots manejando el 80% de mis consultas de clientes automáticamente."
+        },
+        {
+          "name": "Patricia Davis",
+          "date": "03/01/2022",
+          "text": "Mi calendario pasó de estar vacío a estar completamente reservado en solo dos semanas. La automatización de reservas de citas es increíble."
+        },
+        {
+          "name": "Christopher Taylor",
+          "date": "18/01/2022",
+          "text": "La comunidad de apoyo es increíble. Cada pregunta se responde rápidamente y las experiencias compartidas son invaluables."
+        },
+        {
+          "name": "Michelle Garcia",
+          "date": "01/02/2022",
+          "text": "El ROI fue positivo en el primer mes. Este programa se paga solo muchas veces con los resultados que ofrece."
+        },
+        {
+          "name": "Daniel Moore",
+          "date": "14/02/2022",
+          "text": "La sección de arquitectura de embudos por sí sola vale toda la inversión. Mi proceso de ventas ahora está completamente optimizado."
+        },
+        {
+          "name": "Laura Jackson",
+          "date": "28/02/2022",
+          "text": "He tomado muchos cursos en línea, pero ninguno se compara con este. La profundidad y calidad del contenido es excepcional."
+        },
+        {
+          "name": "Kevin Thompson",
+          "date": "10/03/2022",
+          "text": "La automatización de calificación de leads ha transformado mi negocio. Ahora solo hablo con prospectos altamente calificados."
+        },
+        {
+          "name": "Nicole Harris",
+          "date": "24/03/2022",
+          "text": "La mejor educación de marketing que he recibido. Los instructores claramente saben de lo que están hablando."
+        },
+        {
+          "name": "Ryan Clark",
+          "date": "07/04/2022",
+          "text": "La productividad de mi equipo aumentó dramáticamente. Estamos manejando 3 veces más leads con los mismos recursos."
+        },
+        {
+          "name": "Stephanie Lewis",
+          "date": "21/04/2022",
+          "text": "Los tutoriales de integración de ManyChat son completos. Tuve mi primer bot funcionando en horas de comenzar."
+        },
+        {
+          "name": "Brandon Walker",
+          "date": "05/05/2022",
+          "text": "Este programa no solo te enseña qué hacer, te muestra exactamente cómo hacerlo. Sin relleno, solo resultados."
+        },
+        {
+          "name": "Rachel Hall",
+          "date": "19/05/2022",
+          "text": "La función de sincronización de calendario es un salvavidas. Mis citas ahora se gestionan automáticamente sin trabajo manual."
+        },
+        {
+          "name": "Justin Allen",
+          "date": "02/06/2022",
+          "text": "He recomendado esto a todos en mi red. El valor que obtienes es increíble comparado con la inversión."
+        },
+        {
+          "name": "Melissa Young",
+          "date": "16/06/2022",
+          "text": "Las estrategias de recuperación de leads fríos trajeron de vuelta el 40% de mis leads antiguos. Eso solo pagó el programa dos veces."
+        },
+        {
+          "name": "Andrew King",
+          "date": "30/06/2022",
+          "text": "La función del bot de comentarios de Instagram es genial. Es como tener un asistente de ventas 24/7 que nunca duerme."
+        },
+        {
+          "name": "Samantha Wright",
+          "date": "14/07/2022",
+          "text": "Mis costos de anuncios bajaron mientras mi tasa de conversión se disparó. Las estrategias de segmentación son increíblemente efectivas."
+        },
+        {
+          "name": "Matthew Lopez",
+          "date": "28/07/2022",
+          "text": "La estructura del programa es perfecta. Cada módulo se basa en el anterior, haciendo que los conceptos complejos sean fáciles de entender."
+        },
+        {
+          "name": "Jessica Hill",
+          "date": "11/08/2022",
+          "text": "Pasé de luchar por conseguir citas a tener una lista de espera. Este programa cambió todo para mi negocio."
+        },
+        {
+          "name": "Jason Scott",
+          "date": "25/08/2022",
+          "text": "Los flujos de trabajo de automatización están tan bien diseñados. He ahorrado innumerables horas mientras mejoraba la experiencia del cliente."
+        }
+      ]
+    },
+    "bundles": {
+      "messagingBundle": {
+        "title": "Paquete de Mensajería",
+        "price": "$11,750",
+        "oldPrice": "$15,000",
+        "description": "Incluye Light Speed + WhatsApp Money Machine. Dos de las aplicaciones de mensajería más poderosas combinadas para escalar tu negocio más rápido.",
+        "buttonLabel": "Obtener Paquete de Mensajería"
+      },
+      "fullGrowthBundle": {
+        "title": "Paquete de Crecimiento Completo",
+        "price": "$17,000",
+        "oldPrice": "$22,500",
+        "description": "Incluye Go Viral + WhatsApp + Light Speed. Las tres plataformas de mensajería, impulsadas por IA, trabajando juntas.",
+        "buttonLabel": "Unirse a Lista de Espera"
+      },
+      "miniPrograms": {
+        "title": "Programas Mini",
+        "price": "$500-$1500",
+        "description": "¿Quieres enfocarte en un tema específico? ¿Aún no estás listo para el programa completo? No hay problema — ¡prueba nuestro Programa Mini! Rápido, preciso y perfecto para comenzar.",
+        "buttonLabel": "Unirse a Lista de Espera"
+      }
+    },
+    "whyMastery": {
+      "title": "¿Por qué",
+      "titleHighlight": "Mastery?",
+      "description": "Deja de depender de agencias que no entienden tu negocio. Te damos las herramientas para construir un motor de crecimiento interno.",
+      "features": [
+        {
+          "title": "Guías Exactas",
+          "description": "Aprende las guías exactas que usamos para escalar negocios."
+        },
+        {
+          "title": "Toma el Control",
+          "description": "No más tarifas desperdiciadas en agencias. Tú eres dueño de tus datos."
+        },
+        {
+          "title": "Contenido Exclusivo",
+          "description": "Webinars en vivo diarios y actualizaciones de por vida."
+        }
+      ]
+    },
+    "program": {
+      "hoursOfContent": "Horas de Contenido",
+      "readyFunnels": "Embudos Listos",
+      "level": "Nivel",
+      "alumni": {
+        "title": "De Nuestros",
+        "titleHighlight": "Alumnos"
+      },
+      "miniCourses": {
+        "title": "Mini-Cursos",
+        "price": "500 MXN Cada Uno",
+        "proTitle": "Mini-Cursos Pro",
+        "proPrice": "1,500 MXN Cada Uno",
+        "proDescription": "Masterclasses de 8 horas con ejercicios avanzados + sistemas completos."
+      }
+    }
+  },
+  "guides": {
+    "hero": {
+      "title": "Desbloquea tu Potencial de Crecimiento",
+      "subtitle": "Encuentra respuestas a todas tus preguntas sobre Asio, desde Automatización con IA y construcción de CRM hasta escalar tus anuncios y líneas de crédito."
+    },
+    "tabs": {
+      "all": "Todos los Recursos",
+      "automation": "Automatización con IA",
+      "crm": "Integración CRM",
+      "ads": "Escalamiento de Anuncios",
+      "business": "Ideas de Negocio"
+    },
+    "button": "Ver Todas las Guías"
+  },
+  "support": {
+    "hero": {
+      "title": "¿Cómo podemos",
+      "titleHighlight": "ayudarte?",
+      "subtitle": "Chatea para encontrar respuestas, explora guías o abre un ticket de soporte."
+    },
+    "searchBar": {
+      "placeholderAI": "Pregunta a la IA cualquier cosa...",
+      "placeholderHuman": "Pregunta a un humano cualquier cosa...",
+      "aiLabel": "IA",
+      "humanLabel": "Humano"
+    },
+    "cards": [
+      {
+        "title": "Preguntas Frecuentes",
+        "description": "Preguntas y respuestas comunes"
+      },
+      {
+        "title": "Facturación y Pagos",
+        "description": "Facturas, créditos, métodos"
+      },
+      {
+        "title": "Cuenta y Configuración",
+        "description": "Inicio de sesión, perfil, seguridad"
+      },
+      {
+        "title": "Soporte Técnico",
+        "description": "Errores, integraciones, estado"
+      }
+    ],
+    "faq": {
+      "title": "Preguntas Frecuentes",
+      "categories": [
+        {
+          "title": "General",
+          "questions": [
+            {
+              "question": "¿ASIO Vibe es realmente gratuito?",
+              "answer": "Sí, ASIO Vibe es completamente gratuito. Puedes comenzar sin necesidad de tarjeta de crédito."
+            },
+            {
+              "question": "¿Necesito habilidades técnicas para usar ASIO?",
+              "answer": "No, ASIO está diseñado para ser fácil de usar y no requiere habilidades técnicas. Nuestra interfaz intuitiva facilita que cualquiera pueda comenzar."
+            },
+            {
+              "question": "¿Para quién es ASIO?",
+              "answer": "ASIO es perfecto para pequeñas empresas, emprendedores y cualquier persona que busque automatizar su marketing y hacer crecer su negocio."
+            },
+            {
+              "question": "¿Qué tan rápido puedo ver resultados?",
+              "answer": "Los resultados varían según tu negocio e implementación, pero muchos usuarios ven mejoras en las primeras semanas de usar ASIO."
+            },
+            {
+              "question": "¿Qué hace diferente a ASIO de las agencias o freelancers?",
+              "answer": "ASIO te proporciona las herramientas y conocimientos para construir un motor de crecimiento interno, dándote control total sobre tus datos y estrategias sin depender de agencias externas."
+            }
+          ]
+        },
+        {
+          "title": "Facturación y Pagos",
+          "questions": [
+            {
+              "question": "¿Qué métodos de pago aceptan?",
+              "answer": "Aceptamos todas las tarjetas de crédito principales, PayPal y transferencias bancarias."
+            },
+            {
+              "question": "¿Cuándo se me cobrará?",
+              "answer": "Se te cobrará al inicio de cada ciclo de facturación, según el plan que hayas seleccionado."
+            },
+            {
+              "question": "¿Dónde puedo encontrar mis facturas e historial de facturación?",
+              "answer": "Puedes acceder a todas tus facturas e historial de facturación directamente desde el panel de tu cuenta en la sección de Facturación."
+            },
+            {
+              "question": "¿Puedo actualizar o reducir mi plan en cualquier momento?",
+              "answer": "Sí, puedes actualizar o reducir tu plan en cualquier momento. Los cambios se reflejarán en tu próximo ciclo de facturación."
+            },
+            {
+              "question": "¿Los créditos no utilizados se transfieren al próximo mes?",
+              "answer": "Los créditos no utilizados no se transfieren al próximo mes. Los créditos se reinician al inicio de cada ciclo de facturación."
+            },
+            {
+              "question": "¿Cuál es su política de reembolso?",
+              "answer": "Ofrecemos una política de reembolso dentro de los 30 días posteriores a la compra. Por favor, contacta a nuestro equipo de soporte para asistencia con reembolsos."
+            }
+          ]
+        },
+        {
+          "title": "Cuenta y Configuración",
+          "questions": [
+            {
+              "question": "¿Cómo creo una cuenta?",
+              "answer": "Puedes crear una cuenta haciendo clic en el botón Registrarse en nuestra página de inicio. El proceso es rápido y solo requiere tu dirección de correo electrónico."
+            },
+            {
+              "question": "¿Cómo restablezco mi contraseña?",
+              "answer": "Haz clic en 'Olvidé mi contraseña' en la página de inicio de sesión y sigue las instrucciones enviadas a tu dirección de correo electrónico."
+            },
+            {
+              "question": "¿Puedo actualizar mis datos personales?",
+              "answer": "Sí, puedes actualizar tus datos personales en cualquier momento desde la página de configuración de tu cuenta."
+            },
+            {
+              "question": "¿Cómo elimino mi cuenta?",
+              "answer": "Puedes eliminar tu cuenta desde la página de Configuración de la Cuenta. Ten en cuenta que esta acción es permanente y no se puede deshacer."
+            },
+            {
+              "question": "¿Soportan múltiples idiomas?",
+              "answer": "Sí, ASIO soporta múltiples idiomas. Puedes cambiar tu preferencia de idioma en la configuración de tu cuenta."
+            }
+          ]
+        },
+        {
+          "title": "Soporte Técnico",
+          "questions": [
+            {
+              "question": "¿Por qué no puedo iniciar sesión?",
+              "answer": "Si tienes problemas para iniciar sesión, por favor verifica tu correo electrónico y contraseña. Si el problema persiste, usa la función 'Olvidé mi contraseña' o contacta a nuestro equipo de soporte."
+            },
+            {
+              "question": "¿Qué navegadores son compatibles?",
+              "answer": "ASIO funciona mejor con navegadores modernos incluyendo Chrome, Firefox, Safari y Edge. Recomendamos usar la última versión de tu navegador."
+            },
+            {
+              "question": "El Panel no se carga — ¿qué debo hacer?",
+              "answer": "Intenta actualizar tu navegador o limpiar tu caché. Si el problema continúa, contacta a nuestro equipo de soporte técnico para asistencia."
+            },
+            {
+              "question": "¿Cómo reporto un error o bug?",
+              "answer": "Puedes reportar errores o bugs a través del sistema de tickets de soporte en tu panel o contactando directamente a nuestro equipo de soporte."
+            },
+            {
+              "question": "¿Tienen una página de estado para interrupciones?",
+              "answer": "Sí, mantenemos una página de estado que muestra el estado del sistema en tiempo real y cualquier problema en curso. Puedes acceder a ella desde nuestro sitio web."
+            },
+            {
+              "question": "¿Puedo integrar ASIO con mis herramientas existentes?",
+              "answer": "Sí, ASIO ofrece integraciones con muchas herramientas y plataformas populares. Revisa la sección de Integraciones en tu panel para ver las opciones disponibles."
+            }
+          ]
+        }
+      ]
+    },
+    "ticketForm": {
+      "title": "¿Aún necesitas ayuda? Abre un ticket.",
+      "fields": {
+        "fullName": {
+          "label": "Nombre Completo",
+          "placeholder": "Juan Pérez"
+        },
+        "email": {
+          "label": "Correo Electrónico",
+          "placeholder": "juan@ejemplo.com"
+        },
+        "phone": {
+          "label": "Teléfono (opcional)",
+          "placeholder": "+52 55 1234 5678"
+        },
+        "subject": {
+          "label": "Asunto",
+          "placeholder": "¿Cómo podemos ayudarte?"
+        },
+        "message": {
+          "label": "Mensaje",
+          "placeholder": "Describe tu problema..."
+        },
+        "attachments": {
+          "label": "Adjuntos",
+          "uploadText": "Haz clic para subir foto o archivo"
+        },
+        "submit": "Enviar Ticket"
+      }
+    }
+  },
+  "partners": {
+    "hero": {
+      "title": "Conviértete en Socio de Asio",
+      "subtitle": "Únete a nuestro programa de socios y haz crecer tu negocio junto con Asio. Desbloquea beneficios y oportunidades exclusivas."
+    },
+    "whyTitle": "¿Por qué ser Socio de Asio?",
+    "button": "Aplicar como Socio",
+    "benefits": [
+      {
+        "icon": "/images/parthner/global-parthner.svg",
+        "title": "Alcance Global",
+        "description": "Expande tu alcance con miles de microempresas en LATAM."
+      },
+      {
+        "icon": "/images/parthner/seamless-integration.svg",
+        "title": "Integración Sin Problemas",
+        "description": "Integración sin problemas en el panel y CRM de Asio."
+      },
+      {
+        "icon": "/images/parthner/co-marketing.svg",
+        "title": "Co-marketing",
+        "description": "Oportunidades de co-marketing: webinars, artículos, casos de estudio."
+      },
+      {
+        "icon": "/images/parthner/official-recognition.svg",
+        "title": "Reconocimiento Oficial",
+        "description": "Gana visibilidad como Socio Oficial de Asio."
+      }
+    ],
+    "howItWorks": {
+      "title": "Cómo Funciona",
+      "steps": [
+        {
+          "number": "1",
+          "title": "Aplicar",
+          "description": "Envía tu solicitud de socio"
+        },
+        {
+          "number": "2",
+          "title": "Integrar",
+          "description": "Trabaja con nuestro equipo de desarrollo para conectar tu solución"
+        },
+        {
+          "number": "3",
+          "title": "Crecer",
+          "description": "Alcanza nuevos clientes y escala juntos"
+        }
+      ],
+      "button": "Iniciar tu Solicitud"
+    },
+    "partnerTypes": {
+      "technology": {
+        "title": "Socio Tecnológico",
+        "description": "Integración API con el panel y CRM de Asio",
+        "benefits": [
+          "Listado en el Directorio / Marketplace de Socios de Asio",
+          "Oportunidades de marketing conjunto (webinars, artículos, casos de estudio)",
+          "Uso de la insignia oficial \"Socio Tecnológico de Asio\"",
+          "Acceso anticipado a nuevas funciones y programas beta"
+        ]
+      },
+      "agency": {
+        "title": "Socio Agencia",
+        "description": "Soporte técnico prioritario y gerente de socios dedicado",
+        "benefits": [
+          "Recursos de capacitación e incorporación para tu equipo",
+          "Participación en ingresos de clientes referidos",
+          "Campañas co-branded y casos de estudio",
+          "Acceso a la comunidad exclusiva de socios y eventos"
+        ]
+      }
+    },
+    "ourPartners": {
+      "title": "Nuestros Socios",
+      "partners": [
+        "ManyChat",
+        "Meta",
+        "Google",
+        "HubSpot",
+        "Open AI",
+        "Elevenlabs"
+      ]
+    },
+    "applicationForm": {
+      "title": "Enviar Solicitud",
+      "fields": {
+        "fullName": "Nombre Completo",
+        "email": "Dirección de Correo",
+        "website": "Sitio Web",
+        "companyName": "Nombre de la Empresa",
+        "phoneNumber": "Número de Teléfono",
+        "partnershipType": "Tipo de Asociación",
+        "shortMessage": "Mensaje Corto"
+      },
+      "placeholders": {
+        "fullName": "Juan Pérez",
+        "email": "juan@empresa.com",
+        "website": "https://",
+        "companyName": "Empresa S.A.",
+        "phoneNumber": "+52 (555) 000-0000",
+        "shortMessage": "Cuéntanos brevemente por qué te gustaría asociarte con Asio..."
+      },
+      "partnershipTypes": {
+        "technology": "Socio Tecnológico",
+        "agency": "Socio Agencia"
+      },
+      "submitButton": "Enviar Solicitud"
+    }
+  },
+  "affiliate": {
+    "whoCanApply": {
+      "title": "¿Quién Puede Aplicar?",
+      "subtitle": "El programa es perfecto para:",
+      "items": [
+        {
+          "icon": "/images/affiliate/creators.svg",
+          "alt": "Creadores",
+          "text": "Bloggers, influencers y creadores"
+        },
+        {
+          "icon": "/images/affiliate/educators.svg",
+          "alt": "Educadores",
+          "text": "Coaches, consultores y educadores"
+        },
+        {
+          "icon": "/images/affiliate/partner-marketplace.svg",
+          "alt": "Emprendedores",
+          "text": "Emprendedores con audiencias pequeñas"
+        },
+        {
+          "icon": "/images/affiliate/launch.svg",
+          "alt": "Lanzamiento",
+          "text": "Quienes buscan promocionar programas y generar ingresos recurrentes"
+        }
+      ]
+    },
+    "whyJoin": {
+      "title": "¿Por qué unirte al Programa de Afiliados de Asio?",
+      "description": "Unirse al Programa de Afiliados de Asio significa más que solo ganar comisiones: se trata de formar parte de un movimiento que empodera a emprendedores en toda América Latina y más allá."
+    },
+    "howItWorks": {
+      "title": "Cómo Funciona",
+      "steps": [
+        {
+          "number": 1,
+          "title": "Aplica para Convertirte en Afiliado",
+          "description": "Envía el formulario con detalles sobre ti y tu audiencia."
+        },
+        {
+          "number": 2,
+          "title": "Obtén Aprobación",
+          "description": "Recibe tus enlaces de afiliado únicos, capacitación y recursos de marketing."
+        },
+        {
+          "number": 3,
+          "title": "Comienza a Ganar",
+          "description": "Promociona Asio Mastery, ayuda a emprendedores y gana comisiones cada vez que vendas."
+        }
+      ]
+    },
+    "applicationForm": {
+      "title": "Afiliado de Asio",
+      "fields": {
+        "fullName": "Nombre Completo",
+        "email": "Dirección de Correo",
+        "phoneNumber": "Número de Teléfono",
+        "website": "Sitio Web, Blog o Enlaces de Redes Sociales",
+        "audience": "¿A qué audiencia llegas actualmente?",
+        "masteryProgram": "¿Has completado un programa de Asio Mastery?",
+        "whyAffiliate": "¿Por qué quieres convertirte en Afiliado de Asio?",
+        "message": "Mensaje (opcional)"
+      },
+      "placeholders": {
+        "fullName": "ej. Juan Pérez",
+        "email": "ej. juan@ejemplo.com",
+        "phoneNumber": "+52 (555) 000-0000",
+        "website": "Instagram, LinkedIn, URL del Blog",
+        "masteryProgram": "Sí, he completado [nombre del curso]",
+        "whyAffiliate": "Campo de texto corto",
+        "message": "Déjanos un mensaje corto o cualquier otra cosa que quieras que sepamos."
+      },
+      "audienceOptions": [
+        "Emprendedores",
+        "Pequeños empresarios",
+        "Freelancers / Independientes",
+        "Otro"
+      ],
+      "submitButton": "Aplicar Ahora"
+    },
+    "successWall": {
+      "title": "Muro de Éxito de Afiliados",
+      "description": "Mostrando logros reales de afiliados en nuestra comunidad:"
+    }
+  },
+  "webinars": {
+    "heroTitle": "¡Únete a Nuestro Próximo Webinar!",
+    "heroDescription": "Abierto para todos — regístrate hoy y recibe el enlace directamente en tu correo.",
+    "heroCta": "Regístrate Gratis",
+    "pastTitle": "Mira Webinars Pasados",
+    "communityTitle": "Únete a Nuestra Comunidad de WhatsApp",
+    "communityDescription": "Recibe contenido diario para hacer crecer tu negocio, actualizaciones de webinars y eventos, y conecta con otros emprendedores en LATAM.",
+    "communityCta": "Unirse al Grupo",
+    "needGraphicTitle": "NECESITA GRÁFICO",
+    "title": "¿Qué Sigue?",
+    "upcomingTitle": "Próximos Webinars",
+    "nextWebinar": "Próximo Webinar",
+    "tableHeaders": {
+      "date": "FECHA",
+      "topic": "TEMA",
+      "status": "ESTADO",
+      "action": "ACCIÓN"
+    },
+    "status": {
+      "free": "GRATIS",
+      "membersOnly": "SOLO MIEMBROS"
+    },
+    "buttons": {
+      "register": "Registrarse",
+      "joinMaestry": "Unirse a MAESTRY"
+    },
+    "upcomingWebinars": [
+      {
+        "date": "28 Nov 2025",
+        "topic": "Automatización de Ventas con IA 101"
+      },
+      {
+        "date": "29 Nov 2025",
+        "topic": "Embudos Avanzados de Generación de Leads"
+      },
+      {
+        "date": "01 Dic 2025",
+        "topic": "Hacking de Crecimiento de Comunidad"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Sesiones de Estudio",
+        "badge": "Próximamente"
+      },
+      {
+        "title": "Eventos de la Comunidad",
+        "badge": "Próximamente"
+      },
+      {
+        "title": "Guías de Diseño",
+        "badge": "Próximamente"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contacto",
+    "hero": {
+      "title": "Ponte en Contacto con",
+      "titleHighlight": "ASIO",
+      "subtitle": "Ya seas cliente, socio o prensa, nos encantaría saber de ti."
+    },
+    "salesInquiries": {
+      "title": "Consultas de Ventas",
+      "subtitle": "¿Interesado en las soluciones de ASIO? Nuestro equipo de ventas está aquí para guiarte.",
+      "methods": [
+        {
+          "icon": "/images/contact/chat.svg",
+          "title": "Chatea con nosotros",
+          "description": "Inicia un chat en Messenger",
+          "linkText": "Iniciar Chat",
+          "href": "#"
+        },
+        {
+          "icon": "/images/contact/email.svg",
+          "title": "Escríbenos",
+          "description": "ventas@asiomarketing.com"
+        },
+        {
+          "icon": "/images/contact/call.svg",
+          "title": "Llama",
+          "description": "+52 55 5763 1386"
+        }
+      ]
+    },
+    "form": {
+      "name": {
+        "label": "Nombre",
+        "placeholder": "Tu nombre"
+      },
+      "company": {
+        "label": "Empresa",
+        "placeholder": "Nombre de la empresa"
+      },
+      "email": {
+        "label": "Correo electrónico",
+        "placeholder": "nombre@empresa.com"
+      },
+      "message": {
+        "label": "Mensaje",
+        "placeholder": "¿Cómo podemos ayudarte?"
+      },
+      "submit": "Contactar Ventas"
+    },
+    "customerSupport": {
+      "title": "Soporte al Cliente",
+      "subtitle": "¿Necesitas ayuda con tu plan o cuenta de ASIO? Contacta a nuestro equipo de soporte en cualquier momento.",
+      "email": "support@asiomarketing.com",
+      "phone": "+52 55 5763 1386",
+      "buttonText": "Abrir Centro de Ayuda"
+    },
+    "mediaPR": {
+      "title": "Medios y Prensa",
+      "subtitle": "Descubre qué dicen los medios sobre ASIO y cómo estamos transformando el marketing con IA.",
+      "blogCards": [
+        {
+          "category": "Blog de ManyChat",
+          "title": "Cómo ASIO Aumentó las Reuniones en un 500% Usando ManyChat",
+          "description": "Descubre cómo ASIO aprovechó la automatización de chat para reducir el CPL en un 150% y aumentar las reuniones calificadas.",
+          "buttonText": "Leer Artículo",
+          "icon1": "/images/contact/blog-message.svg",
+          "iconStyle": "blue",
+          "backgroundGradient": "linear-gradient(0deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.00) 100%)",
+          "iconBackgroundGradient": "linear-gradient(0deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.00) 100%)",
+          "iconContainerBackground": "linear-gradient(0deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.00) 100%)",
+          "href": "https://manychat.com/blog/asio-case-study/"
+        },
+        {
+          "category": "Techla – Noticias",
+          "title": "La nueva era del marketing: cómo la IA Agéntica está ayudando",
+          "description": "Nos mencionaron en Techla, el medio de tecnología más reconocido en México. Hablan sobre cómo la IA está revolucionando las ventas en LATAM… y cómo nuestro sistema ya lo está aplicando.",
+          "buttonText": "Leer Artículo",
+          "icon1": "/images/contact/blog-techla.svg",
+          "iconStyle": "purple",
+          "backgroundGradient": "linear-gradient(0deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.00) 100%)",
+          "iconBackgroundGradient": "linear-gradient(0deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.00) 100%)",
+          "iconContainerBackground": "linear-gradient(0deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.00) 100%)",
+          "href": "https://acortar.link/MjiSF3"
+        }
+      ]
+    },
+    "contactCards": [
+      {
+        "icon": "/images/contact/sales.svg",
+        "title": "Consultas de Ventas",
+        "href": "CONTACT_SALES_INQUIRIES",
+        "badge": {
+          "text": "Contactar Ventas",
+          "variant": "sales"
+        }
+      },
+      {
+        "icon": "/images/contact/support.svg",
+        "title": "Soporte al Cliente",
+        "href": "CONTACT_CUSTOMER_SUPPORT",
+        "badge": {
+          "text": "Obtener Ayuda",
+          "variant": "support"
+        }
+      },
+      {
+        "icon": "/images/contact/media.svg",
+        "title": "Medios y Prensa",
+        "href": "CONTACT_MEDIA_PR",
+        "badge": {
+          "text": "Kit de Prensa",
+          "variant": "media"
+        }
+      },
+      {
+        "icon": "/images/contact/location.svg",
+        "title": "Ubicaciones de Oficinas",
+        "href": "CONTACT_OFFICE_LOCATIONS",
+        "badge": {
+          "text": "Ver Mapas",
+          "variant": "locations"
+        }
+      }
+    ],
+    "offices": {
+      "title": "Nuestras Oficinas",
+      "subtitle": "Operamos globalmente con sede en México y equipos en USA, LATAM e Israel.",
+      "list": [
+        {
+          "icon": "/images/contact/city.svg",
+          "city": "Ciudad de México",
+          "badge": "(Sede)",
+          "department": "Centro de Operaciones y Ventas",
+          "address": "C. Bahía de las Palmas 24-Interior 203,\nVerónica Anzúres, Miguel Hidalgo,\n11300 Ciudad de México, CDMX"
+        },
+        {
+          "icon": "/images/contact/dev.svg",
+          "city": "Tel Aviv",
+          "department": "Centro de Producto y Desarrollo",
+          "address": "Bograshov 73, Tel Aviv, Israel"
+        },
+        {
+          "icon": "/images/contact/setting.svg",
+          "city": "Miami",
+          "department": "Oficina USA",
+          "address": "1530 NE 191st Street,\nMiami, Florida, 33179"
+        },
+        {
+          "icon": "/images/contact/sun.svg",
+          "city": "Cancún",
+          "department": "División de Marketing y Estrategia",
+          "address": "Av. Bonampak, Sm. 6, Mz. 1, Lot. 1 PISO 5, 77500 Cancún, Q.R."
+        }
+      ]
+    }
+  },
+  "termsAndConditions": {
+    "sidebar": {
+      "terms": "Términos y Condiciones",
+      "cookies": "Política de Cookies",
+      "finance": "Finanzas y Crédito",
+      "mastery": "Políticas de Maestría",
+      "security": "Seguridad y Cumplimiento",
+      "disclaimer": "Descargo de Responsabilidad"
+    },
+    "terms": {
+      "title": "Términos y Condiciones de Asio",
+      "sections": {
+        "introduction": {
+          "title": "1. Introducción",
+          "content": "Bienvenido a ASIO, una empresa operada por Muan Group. Al acceder y usar nuestros servicios, acepta cumplir con estos términos y condiciones. Por favor, lea este documento cuidadosamente. Si no está de acuerdo con estos términos, no use nuestros servicios."
+        },
+        "definitions": {
+          "title": "2. Definiciones",
+          "asio": "\"ASIO\": Se refiere a la empresa operada bajo Muan Group que ofrece servicios de marketing conversacional basados en inteligencia artificial.",
+          "user": "\"Usuario\": Se refiere a una persona o entidad que accede y usa los servicios de ASIO.",
+          "services": "\"Servicios\": Describe un conjunto de soluciones de marketing conversacional, que incluyen pero no se limitan a automatización de embudos de ventas, generación de leads y optimización de anuncios digitales, ofrecidos por ASIO."
+        },
+        "eligibility": {
+          "title": "3. Elegibilidad",
+          "intro": "Para ser elegible para usar los servicios de ASIO, debe:",
+          "items": [
+            "Ser mayor de edad según las leyes de su país de residencia.",
+            "Proporcionar información verdadera, completa y actualizada durante el proceso de registro.",
+            "Aceptar y cumplir con estos términos y condiciones."
+          ]
+        },
+        "description": {
+          "title": "4. Descripción de los Servicios",
+          "intro": "ASIO ofrece una plataforma de marketing integral impulsada por IA. Nuestros servicios incluyen:",
+          "items": [
+            "Automatización de Embudos de Ventas: Crear y gestionar embudos de ventas automatizados para optimizar la conversión de leads.",
+            "Generación de Leads: Identificar y capturar clientes potenciales a través de estrategias avanzadas de marketing digital.",
+            "Optimización de Anuncios Digitales: El diseño, implementación y monitoreo de campañas publicitarias en varias plataformas digitales para maximizar el retorno de la inversión."
+          ]
+        },
+        "registration": {
+          "title": "5. Registro y Cuenta de Usuario",
+          "intro": "Para acceder a ciertos servicios, debe crear una cuenta proporcionando información precisa y actualizada. Usted es responsable de:",
+          "items": [
+            "Mantener la confidencialidad de sus credenciales de acceso.",
+            "Notificar inmediatamente a ASIO sobre cualquier uso no autorizado de su cuenta.",
+            "Asegurar que su información de contacto y detalles de pago estén siempre actualizados."
+          ]
+        },
+        "acceptableUse": {
+          "title": "6. Uso Aceptable de los Servicios",
+          "intro": "Usted acepta:",
+          "items": [
+            "Usar los Servicios solo para fines legales y de acuerdo con estos Términos.",
+            "No usar los servicios para transmitir contenido ilegal, ofensivo, difamatorio o que infrinja los derechos de terceros.",
+            "No intentar acceder a los sistemas, datos o información de ASIO u otros usuarios sin autorización.",
+            "No participar en actividades que puedan dañar, deshabilitar o sobrecargar la infraestructura de ASIO."
+          ]
+        },
+        "plans": {
+          "title": "7. Planes y Pagos",
+          "intro": "ASIO ofrece diferentes planes de suscripción adaptados a las necesidades de cada cliente. Los detalles específicos de cada plan, incluidos precios y características, se pueden encontrar en nuestro sitio web. Al suscribirse a un plan, acepta:",
+          "items": [
+            "Pagar las tarifas correspondientes dentro de los plazos establecidos.",
+            "Proporcionar información de pago válida y actualizada.",
+            "Autorizar a ASIO a cobrar los montos correspondientes al método de pago seleccionado."
+          ]
+        },
+        "refund": {
+          "title": "8. Política de Reembolso",
+          "paragraph1": "Debido a la naturaleza de nuestros servicios digitales y personalizados, ASIO no ofrece reembolsos una vez que el servicio ha sido activado y entregado. Sin embargo, si experimenta problemas o no está satisfecho, puede contactar al equipo de soporte de ASIO para evaluación y solución.",
+          "paragraph2": "Los reembolsos solo se consideran en casos excepcionales, bajo los siguientes criterios:",
+          "criteria": [
+            "Que el cliente no haya recibido ningún servicio de ASIO, y",
+            "Que haya visto todos los videos de entrenamiento incluidos en el programa, y",
+            "Que, después de haber solicitado activamente soporte, no haya podido usar el programa efectivamente."
+          ],
+          "paragraph3": "Es importante aclarar que el tiempo estimado de \"72 horas para obtener una reunión\" se aplica solo en ciertos escenarios y depende del nivel de progreso y preparación del cliente al momento de comprar el programa.",
+          "paragraph4": "Una vez que ASIO usa su propia tarjeta para cubrir el presupuesto publicitario inicial, no se emiten reembolsos bajo ninguna circunstancia, ya que esto indica que:",
+          "indicators": [
+            "La fase de implementación se ha completado,",
+            "El capital propio de ASIO se ha puesto en riesgo,",
+            "Se ha invertido una cantidad significativa de tiempo y recursos en la cuenta del cliente."
+          ],
+          "paragraph5": "A partir de ese momento, es responsabilidad del cliente continuar invirtiendo en publicidad y tomar el control de su propio negocio. El éxito del programa depende en gran medida del compromiso, seguimiento y ejecución del cliente."
+        },
+        "intellectualProperty": {
+          "title": "9. Propiedad Intelectual",
+          "intro": "Todo el contenido, marcas comerciales, logotipos, diseños, software y otros elementos asociados con los servicios de ASIO son propiedad exclusiva de ASIO o sus licenciantes y están protegidos por las leyes de propiedad intelectual. Usted acepta:",
+          "items": [
+            "No reproducir, distribuir o modificar el contenido sin autorización previa por escrito de ASIO.",
+            "No usar ninguna marca comercial o logotipo de ASIO sin consentimiento expreso."
+          ]
+        },
+        "confidentiality": {
+          "title": "10. Confidencialidad",
+          "content": "ASIO y el usuario acuerdan mantener la confidencialidad de toda la información sensible o propietaria intercambiada durante la prestación de servicios. Esta obligación permanece en vigor incluso después de la terminación de la relación contractual."
+        },
+        "personalData": {
+          "title": "11. Protección de Datos Personales",
+          "content": "ASIO se compromete a proteger los datos personales de los usuarios de acuerdo con las leyes aplicables. Consulte nuestra Política de Privacidad en nuestro sitio web para obtener más detalles sobre cómo se recopila, usa y protege la información."
+        },
+        "liability": {
+          "title": "12. Limitación de Responsabilidad",
+          "intro": "Si bien ASIO se esfuerza por proporcionar servicios de alta calidad, no garantizamos que los servicios estén libres de errores o sean ininterrumpidos. En la medida permitida por la ley, ASIO no será responsable de:",
+          "items": [
+            "Daños directos, indirectos, incidentales o consecuentes derivados del uso o la imposibilidad de usar los servicios.",
+            "Pérdida de ingresos, datos o reputación."
+          ]
+        },
+        "modifications": {
+          "title": "13. Modificaciones a los Términos y Condiciones",
+          "content": "ASIO se reserva el derecho de modificar estos términos y condiciones en cualquier momento. Las modificaciones entrarán en vigor al publicarse en nuestro sitio web, y se recomienda a los usuarios que revisen el documento periódicamente para mantenerse informados de cualquier cambio."
+        },
+        "termination": {
+          "title": "14. Terminación del Servicio",
+          "intro": "ASIO puede suspender o terminar su acceso a los servicios, incluyendo:",
+          "items": [
+            "Incumplimiento de estos términos y condiciones.",
+            "Uso indebido o fraudulento de los servicios.",
+            "Requisito legal o gubernamental."
+          ],
+          "paragraph": "Puede cancelar su suscripción en cualquier momento, sujeto a las políticas de cancelación específicas de su plan."
+        },
+        "law": {
+          "title": "15. Ley Aplicable y Jurisdicción",
+          "content": "Estos términos y condiciones se rigen por las leyes aplicables en la jurisdicción donde ASIO tiene su sede. Cualquier disputa relacionada con estos términos será sometida a los tribunales competentes de esa jurisdicción."
+        },
+        "contact": {
+          "title": "16. Contacto",
+          "content": "Si tiene preguntas o aclaraciones sobre estos términos y condiciones, comuníquese con ASIO a través de los métodos de contacto proporcionados en nuestro sitio web."
+        }
+      },
+      "annex1": {
+        "title": "Anexo I - Condiciones del Bono de $1,000 MXN para Anuncios",
+        "intro": "Este apéndice detalla los términos y condiciones específicos para la asignación del bono exclusivo de $1,000 MXN para clientes que se inscriben en el programa Light Speed: Citas en 72 Horas.",
+        "sections": {
+          "nature": {
+            "title": "1. Naturaleza del Bono",
+            "content": "El bono de $1,000 MXN es un incentivo proporcionado por ASIO para ayudar a los participantes del programa a lanzar sus primeras campañas publicitarias. Este bono no es un descuento de registro ni un reembolso en efectivo, sino un saldo promocional activado bajo condiciones específicas."
+          },
+          "requirements": {
+            "title": "2. Requisitos para ser Elegible",
+            "intro": "Para acceder al bono, el participante debe:",
+            "items": [
+              "Permanecer inscrito en el programa y completar al menos un mes de participación activa.",
+              "Demostrar el uso adecuado del sistema siguiendo las estrategias enseñadas en el curso.",
+              "Solicitar el bono dentro del período de validez (hasta 30 días después de completar el primer mes)."
+            ]
+          },
+          "procedure": {
+            "title": "3. Procedimiento para Activar el Bono",
+            "content": "Una vez cumplidos los requisitos, envíe una solicitud a través del canal designado por ASIO. El equipo de soporte revisará en un plazo de hasta 7 días hábiles."
+          },
+          "restrictions": {
+            "title": "4. Restricciones",
+            "content": "No transferible, no canjeable por efectivo. ASIO se reserva el derecho de negar el bono en casos de fraude o uso indebido."
+          }
+        }
+      },
+      "appendix2": {
+        "title": "Apéndice 2: Política de Garantía del Curso Light Speed 72 Horas",
+        "sections": {
+          "purpose": {
+            "title": "1. Propósito de la garantía",
+            "content": "Esta garantía tiene como objetivo asegurar la satisfacción de los clientes que compran el curso Light Speed y aplican completamente las estrategias enseñadas dentro del programa."
+          },
+          "conditions": {
+            "title": "2. Condiciones para la aplicación de la garantía",
+            "content": "Debe completar el 100% del curso dentro de 72 horas, implementar todas las estrategias con evidencia, enviar un informe detallado y haber participado activamente en las sesiones de soporte. Solicitar dentro de 7 días después del final del curso."
+          },
+          "procedure": {
+            "title": "3. Procedimiento",
+            "content": "Envíe un correo electrónico a compliance@asiomarketing.com con el asunto 'Solicitud de Garantía - Light Speed' adjuntando pruebas."
+          },
+          "exclusions": {
+            "title": "4. Exclusiones",
+            "content": "No aplica si el curso no se completó en 72h, evidencia insuficiente, solicitud fuera del período de 7 días, o solicitudes de reembolso previas."
+          }
+        }
+      }
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "intro": "En ASIO, utilizamos cookies y tecnologías similares para mejorar su experiencia en nuestro sitio web, personalizar contenido y anuncios, proporcionar funciones de redes sociales y analizar el tráfico.",
+      "sections": {
+        "whatAre": {
+          "title": "1. ¿Qué son las Cookies?",
+          "content": "Las cookies son pequeños archivos de texto almacenados en su dispositivo. Pueden ser cookies de sesión (eliminadas cuando se cierra el navegador) o cookies persistentes (permanecen hasta que se eliminen)."
+        },
+        "types": {
+          "title": "2. ¿Qué Tipos de Cookies Utilizamos?",
+          "items": [
+            "Cookies Esenciales: Necesarias para el funcionamiento básico (seguridad, inicio de sesión).",
+            "Cookies de Rendimiento y Análisis: Miden el rendimiento (Google Analytics, Meta Pixel, Hotjar).",
+            "Cookies de Funcionalidad: Recuerdan preferencias (Idioma, Ubicación).",
+            "Cookies de Publicidad y Marketing: Muestran anuncios relevantes (Google Ads, Facebook Ads)."
+          ]
+        },
+        "manage": {
+          "title": "3. ¿Cómo Gestionar y Deshabilitar las Cookies?",
+          "content": "Puede configurar o bloquear cookies a través de la configuración de su navegador (Chrome, Firefox, Edge, Safari) o a través del banner de cookies de nuestro sitio web."
+        },
+        "thirdParty": {
+          "title": "4. Uso de Cookies de Terceros",
+          "content": "Algunas cookies son colocadas por terceros (redes sociales, análisis) sobre los cuales no tenemos control directo."
+        },
+        "changes": {
+          "title": "5. Cambios en la Política de Cookies",
+          "content": "Podemos actualizar esta política en cualquier momento. ¿Preguntas? Contacte compliance@asiomarketing.com."
+        }
+      }
+    },
+    "finance": {
+      "title": "Políticas de Finanzas y Crédito",
+      "sections": {
+        "overview": {
+          "title": "1. Resumen",
+          "content": "Estas políticas aclaran cómo funcionan los pagos, créditos, facturación y reembolsos en la plataforma."
+        },
+        "paymentTerms": {
+          "title": "2. Términos de Pago",
+          "items": [
+            "Métodos Aceptados: Tarjetas de crédito/débito principales, PayPal, Mercado Pago",
+            "Moneda: USD",
+            "Facturación Única: Facturado en su totalidad, sin renovación automática",
+            "Facturación Recurrente: Se renueva automáticamente al inicio del ciclo",
+            "Suscripciones de Terceros: Facturadas por separado por proveedores como ManyChat, Calendly"
+          ]
+        },
+        "credits": {
+          "title": "3. Créditos ASIO",
+          "items": [
+            "Uso: Moneda digital para campañas (Meta, WhatsApp)",
+            "Validez: Durante la suscripción activa, los créditos no utilizados no se transfieren a menos que se especifique",
+            "Ganar Créditos Extra: Generación de leads, participación en la comunidad, ofertas especiales"
+          ]
+        },
+        "billing": {
+          "title": "4. Facturación y Facturas",
+          "content": "Las facturas son accesibles desde la cuenta ASIO y la facturación ocurre al inicio de cada ciclo."
+        },
+        "refund": {
+          "title": "5. Política de Reembolso y Cancelación",
+          "items": [
+            "Suscripciones: Cancelar en cualquier momento, plan activo hasta el final del ciclo, sin reembolsos parciales",
+            "Programas de Maestría Asio: Todas las ventas finales, sin reembolsos debido al acceso digital inmediato"
+          ]
+        },
+        "latePayments": {
+          "title": "6. Pagos Tardíos y Transacciones Fallidas",
+          "content": "Los pagos fallidos resultan en notificación y los pagos no resueltos pueden llevar a la suspensión."
+        },
+        "dispute": {
+          "title": "7. Resolución de Disputas",
+          "content": "Contacte compliance@asiomarketing.com dentro de 14 días de la fecha de facturación por cargos incorrectos."
+        }
+      }
+    },
+    "mastery": {
+      "title": "Políticas de Maestría ASIO",
+      "sections": {
+        "refund": {
+          "title": "Política de Reembolso",
+          "content": "No ofrecemos reembolsos para los programas de Maestría ASIO debido a la naturaleza digital y el acceso inmediato proporcionado. Nos enfocamos en Soporte y Orientación para asegurar el éxito en lugar de reembolsos."
+        },
+        "cancellations": {
+          "title": "Cancelaciones",
+          "content": "La inscripción no puede pausarse, cancelarse o transferirse una vez comprada. Usted conserva acceso de por vida."
+        }
+      }
+    },
+    "security": {
+      "title": "Política de Seguridad y Cumplimiento",
+      "intro": "ASIO Marketing se compromete a mantener los más altos estándares de seguridad, privacidad y cumplimiento regulatorio (TCPA, DNC, GDPR).",
+      "sections": {
+        "dataPrivacy": {
+          "title": "1. Privacidad y Seguridad de Datos",
+          "content": "Datos almacenados usando cifrado AES-256. Acceso restringido al personal autorizado con MFA. Escaneos de vulnerabilidad rutinarios."
+        },
+        "dnc": {
+          "title": "2. Gestión de Lista de No Llamar (DNC)",
+          "content": "ASIO hace cumplir estrictamente el cumplimiento de los registros DNC. Los clientes son responsables de asegurar procedimientos legales de opt-in para listas importadas."
+        },
+        "tcpa": {
+          "title": "3. Cumplimiento TCPA",
+          "content": "Los mensajes promocionales requieren consentimiento previo expreso por escrito. Los mensajes deben identificar al remitente y proporcionar opt-out. Los clientes indemnizan a ASIO por uso indebido."
+        },
+        "gdpr": {
+          "title": "4. Cumplimiento GDPR e Internacional",
+          "content": "Datos procesados bajo bases legales. Los individuos tienen derechos de acceso/rectificación/eliminación de datos. Transferencias transfronterizas bajo SCCs."
+        },
+        "enforcement": {
+          "title": "5. Cumplimiento y Responsabilidad",
+          "content": "Auditorías regulares y capacitación anual. Las violaciones resultan en acción disciplinaria o terminación."
+        },
+        "forceMajeure": {
+          "title": "6. Fuerza Mayor",
+          "content": "ASIO no es responsable de retrasos causados por eventos más allá del control razonable."
+        }
+      }
+    },
+    "disclaimer": {
+      "title": "Descargo de Responsabilidad",
+      "intro": "La información proporcionada en el sitio web y cursos de ASIO es solo para fines informativos generales. No hacemos garantías con respecto a los resultados.",
+      "items": [
+        "Sin Garantía de Resultados: El rendimiento pasado no garantiza resultados futuros.",
+        "Sin Asesoramiento Profesional: No es asesoramiento legal, financiero o fiscal.",
+        "Herramientas de Terceros: ASIO no es responsable de la disponibilidad o cumplimiento de plataformas de terceros.",
+        "Limitación de Responsabilidad: ASIO no es responsable de daños directos o indirectos derivados del uso de servicios."
+
+      ]
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog &",
+      "titleHighlight": "Insights",
+      "subtitle": "Consejos prácticos e ideas audaces sobre marketing, IA y negocios - todo lo que necesitas para escalar"
+    },
+    "searchBar": {
+      "placeholder": "Pregunta a la IA: ¿Cómo mejoro mi embudo?"
+    },
+    "posts": [
+      {
+        "date": "26 Nov, 2025",
+        "category": "Embudos",
+        "title": "5 Estrategias de Embudo Comprobadas para Duplicar tus Leads",
+        "description": "Descubre cómo las microempresas están usando embudos simples y automatizados para atraer mejores leads, reducir el gasto en publicidad y escalar más rápido — sin esfuerzo adicional.",
+        "buttonText": "Leer Más"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "all",
+        "label": "Todos los Artículos",
+        "filter": ""
+      },
+      {
+        "id": "digital-marketing",
+        "label": "Marketing Digital",
+        "filter": "Marketing Digital"
+      },
+      {
+        "id": "funnels-automation",
+        "label": "Embudos y Automatización",
+        "filter": "Automatización"
+      },
+      {
+        "id": "ai-marketing",
+        "label": "IA en Marketing",
+        "filter": "IA"
+      },
+      {
+        "id": "business-insights",
+        "label": "Perspectivas de Negocio",
+        "filter": "Estrategia"
+      }
+    ],
+    "postCards": [
+      {
+        "category": "IA en Marketing",
+        "date": "hace 2 días",
+        "title": "El Futuro de los Agentes de IA en Atención al Cliente",
+        "description": "Por qué los chatbots están fuera y los agentes autónomos están dentro. Aprende cómo configurar tu primer representante de soporte de IA en menos de 10 minutos.",
+        "linkText": "Leer Artículo",
+        "icon": "/images/blog/blog-robog.svg",
+        "iconWidth": 36,
+        "iconHeight": 36,
+        "href": "#",
+        "variant": "blue1"
+      },
+      {
+        "category": "Marketing Digital",
+        "date": "hace 5 días",
+        "title": "5 Estrategias de Crecimiento que Realmente Funcionan",
+        "description": "Descubre tácticas probadas para escalar tu negocio más rápido. Desde bucles virales hasta programas de referidos, aprende qué impulsa el crecimiento real.",
+        "linkText": "Leer Artículo",
+        "icon": "/images/blog/blog-stats.svg",
+        "iconWidth": 48,
+        "iconHeight": 24,
+        "href": "#",
+        "variant": "green"
+      },
+      {
+        "category": "Automatización",
+        "date": "hace 1 semana",
+        "title": "Automatiza tu Flujo de Trabajo de Marketing",
+        "description": "Ahorra horas cada semana automatizando tareas repetitivas. Así es como configurar tu primera secuencia de automatización de marketing.",
+        "linkText": "Leer Artículo",
+        "icon": "/images/blog/blog-spark.svg",
+        "iconWidth": 44,
+        "iconHeight": 48,
+        "href": "#",
+        "variant": "purple"
+      },
+      {
+        "category": "Analítica",
+        "date": "hace 1 semana",
+        "title": "Entendiendo tus Métricas de Marketing",
+        "description": "Aprende qué métricas importan más y cómo rastrearlas efectivamente. Deja de adivinar y comienza a tomar decisiones basadas en datos.",
+        "linkText": "Leer Artículo",
+        "icon": "/images/blog/blog-under.svg",
+        "iconWidth": 48,
+        "iconHeight": 48,
+        "href": "#",
+        "variant": "gray"
+      },
+      {
+        "category": "Perspectivas de Negocio",
+        "date": "hace 2 semanas",
+        "title": "Construyendo tu Estrategia de Marketing",
+        "description": "Una guía completa para crear una estrategia de marketing que se alinee con tus objetivos comerciales y genere resultados.",
+        "linkText": "Leer Artículo",
+        "icon": "/images/blog/blog-phone.svg",
+        "iconWidth": 48,
+        "iconHeight": 44,
+        "href": "#",
+        "variant": "orange"
+      },
+      {
+        "category": "Comunidad",
+        "date": "hace 3 semanas",
+        "title": "Construyendo una Comunidad Próspera",
+        "description": "Aprende cómo construir y comprometer una comunidad alrededor de tu marca. Desde foros hasta redes sociales, descubre qué funciona.",
+        "linkText": "Leer Artículo",
+        "icon": "/images/blog/blog-people.svg",
+        "iconWidth": 34,
+        "iconHeight": 48,
+        "href": "#",
+        "variant": "blue2"
+      }
+    ],
+    "newsletter": {
+      "title": "¿Quieres poner estas estrategias en acción?",
+      "subtitle": "Únete a nuestra comunidad para consejos diarios de crecimiento y webinars.",
+      "inputPlaceholder": "Ingresa tu correo electrónico",
+      "buttonText": "Únete a nuestro boletín"
+    }
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "intro": "Bienvenido a ASIO, una empresa operada por Muan Group. Estamos comprometidos a proteger su información personal y respetar su privacidad. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y protegemos su información cuando utiliza nuestros servicios.",
+    "sections": {
+      "informationCollection": {
+        "title": "1. Información que Recopilamos",
+        "providedByUser": {
+          "title": "1.1 Información proporcionada por el usuario:",
+          "registration": {
+            "label": "Información de Registro:",
+            "content": "Nombre, dirección de correo electrónico, número de teléfono y otra información relevante para crear su cuenta."
+          },
+          "payment": {
+            "label": "Información de pago:",
+            "content": "Datos necesarios para procesar pagos, como tarjeta de crédito/débito o información de facturación."
+          },
+          "contact": {
+            "label": "Información de contacto:",
+            "content": "Información ingresada en formularios de contacto o soporte."
+          }
+        },
+        "collectedAutomatically": {
+          "title": "1.2 Información recopilada automáticamente:",
+          "usageData": {
+            "label": "Datos de Uso:",
+            "content": "Información sobre su actividad en nuestra plataforma, como páginas visitadas, tiempo de navegación y patrones de interacción."
+          },
+          "ipAddress": {
+            "label": "Dirección IP y datos del dispositivo:",
+            "content": "Incluyendo tipo de dispositivo, sistema operativo, navegador web y ubicación aproximada."
+          },
+          "cookies": {
+            "label": "Cookies:",
+            "content": "Recopilamos información a través de cookies para mejorar su experiencia. Para más detalles, consulte nuestra Política de Cookies."
+          }
+        }
+      },
+      "howWeUse": {
+        "title": "2. Cómo Usamos su Información",
+        "content": "Utilizamos la información que recopilamos para los siguientes propósitos:",
+        "purposes": [
+          "Prestación de servicios",
+          "Mejora de la experiencia del usuario",
+          "Análisis de servicios",
+          "Marketing (con consentimiento)",
+          "Cumplimiento legal"
+        ]
+      },
+      "informationSharing": {
+        "title": "3. Compartir Información",
+        "intro": "No vendemos ni alquilamos su información personal. Sin embargo, podemos compartir su información en las siguientes circunstancias:",
+        "circumstances": [
+          "Proveedores de Servicios",
+          "Cumplimiento legal",
+          "Fusión o Adquisición"
+        ]
+      },
+      "dataSecurity": {
+        "title": "4. Seguridad de Datos",
+        "content": "Implementamos medidas de seguridad técnicas y organizativas para proteger su información contra acceso no autorizado, alteración o divulgación."
+      },
+      "userRights": {
+        "title": "5. Derechos del Usuario",
+        "intro": "Usted tiene los siguientes derechos con respecto a su información personal:",
+        "rights": [
+          "Acceso y rectificación",
+          "Eliminación de datos",
+          "Restricción del procesamiento",
+          "Oposición al procesamiento"
+        ],
+        "contact": "Para ejercer estos derechos, contáctenos en compliance@asiomarketing.com."
+      },
+      "dataRetention": {
+        "title": "6. Retención de Datos",
+        "content": "Conservamos su información durante el tiempo necesario para proporcionar nuestros servicios y cumplir con las obligaciones legales."
+      },
+      "useOfCookies": {
+        "title": "7. Uso de Cookies",
+        "content": "ASIO utiliza cookies y otras tecnologías de seguimiento. Para más detalles, consulte nuestra Política de Cookies."
+      },
+      "internationalTransfers": {
+        "title": "8. Transferencias Internacionales de Datos",
+        "content": "Su información puede ser transferida y almacenada en servidores ubicados en otros países con diferentes leyes de protección de datos."
+      },
+      "thirdPartyLinks": {
+        "title": "9. Enlaces a Terceros",
+        "content": "Nuestra plataforma puede contener enlaces a sitios web de terceros. No somos responsables de las prácticas de privacidad de los sitios de terceros vinculados desde nuestra plataforma."
+      },
+      "changes": {
+        "title": "10. Cambios a esta Política de Privacidad",
+        "content": "Podemos actualizar esta Política de Privacidad en cualquier momento. Los cambios se publicarán en esta página."
+      },
+      "contact": {
+        "title": "11. Contacto",
+        "content": "Si tiene alguna pregunta sobre esta Política de Privacidad, contáctenos en contact@asiomarketing.com."
+      }
+    }
+  },
+  "checkout": {
+    "oneTimePayment": "Pago Único",
+    "lifetimeAccess": "Acceso de Por Vida",
+    "support247": "Soporte 24/7",
+    "emailAddress": "DIRECCIÓN DE CORREO",
+    "processing": "Procesando...",
+    "pay": "Pagar",
+    "guaranteedSafeCheckout": "Checkout Seguro Garantizado",
+    "orPayWith": "O Pagar Con",
+    "hoursOfContent": "Horas de Contenido",
+    "readyFunnels": "Embudos Listos",
+    "level": "Nivel"
+  }
+}

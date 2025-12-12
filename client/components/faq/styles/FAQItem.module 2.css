@@ -1,0 +1,83 @@
+.faqItem {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 20px 0;
+}
+.faqItem:last-child { border-bottom: none; }
+
+.questionButton {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: opacity 0.2s ease;
+}
+.questionButton:hover { opacity: 0.7; }
+
+.question {
+  font-weight: 400;
+  font-size: 29px;
+  line-height: 22px;
+  color: #1e2024;
+  flex: 1;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  color: #1e2024;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.answer {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 22px;
+  color: #1e2024;
+  margin-top: 20px;
+  padding-right: 40px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.bankFaqItem {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+  padding: 20px 0;
+}
+.bankFaqItem:last-child { border-bottom: none; }
+
+.bankQuestion {
+  font-weight: 400;
+  font-size: 29px;
+  line-height: 22px;
+  color: #FFFFFF; 
+  flex: 1;
+}
+
+.bankAnswer {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 22px;
+  color: #D1D5DB; 
+  margin-top: 20px;
+  padding-right: 40px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.bankIcon {
+  width: 24px;
+  height: 24px;
+  color: #FFFFFF;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}

@@ -1,0 +1,275 @@
+.blogPostCard {
+  width: 350px;
+  height: 410px;
+  border-radius: 36.679px;
+  border: 1px solid #E5E7EB;
+  background: #FFF;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: -26.626px -34.356px 12.025px 0 rgba(24,45,78,0) inset, -17.178px -22.332px 11.166px 0 rgba(24,45,78,0.01) inset, -9.448px -12.025px 9.448px 0 rgba(24,45,78,0.03) inset, -4.295px -5.153px 6.871px 0 rgba(24,45,78,0.06) inset, -0.859px -1.718px 3.436px 0 rgba(24,45,78,0.07) inset, 87.609px 134.848px 44.663px 0 rgba(27,38,70,0), 55.829px 85.891px 41.228px 0 rgba(27,38,70,0.01), 31.78px 48.099px 34.356px 0 rgba(27,38,70,0.05), 13.743px 21.473px 25.767px 0 rgba(27,38,70,0.09), 3.436px 5.153px 13.743px 0 rgba(27,38,70,0.10), 0 3.668px 18.339px 0 rgba(0,0,0,0.03);
+}
+
+.iconContainer {
+  width: 100%;
+  height: 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 36px 36px 0 0;
+}
+
+.iconContainerBlue1 {
+  background: rgba(186, 230, 253, 0.30);
+}
+
+.iconContainerGreen {
+  background: rgba(193, 225, 193, 0.30);
+}
+
+.iconContainerPurple {
+  background: rgba(233, 213, 255, 0.30);
+}
+
+.iconContainerGray {
+  background: rgba(243, 244, 246, 1);
+}
+
+.iconContainerOrange {
+  background: rgba(255, 218, 193, 0.3);
+}
+
+.iconContainerBlue2 {
+  background: rgba(186, 230, 253, 0.30);
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.contentContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 16px;
+  min-height: 0;
+}
+
+.metaContainer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.categoryBadge {
+  width: auto;
+  height: 23.841px;
+  border-radius: 9168.784px;
+  font-family: "SF Pro", sans-serif;
+  font-size: 11.004px;
+  font-weight: 700;
+  line-height: 14.672px;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.categoryBadgeBlue1 {
+  border: 0.917px solid #DBEAFE;
+  background: #DBEAFE;
+  color: rgba(29, 78, 216, 1);
+}
+
+.categoryBadgeGreen {
+  border: 0.917px solid #DCFCE7;
+  background: #DCFCE7;
+  color: rgba(21, 128, 61, 1);
+}
+
+.categoryBadgePurple {
+  border: 0.917px solid #DDD6FE;
+  background: #DDD6FE;
+  color: rgba(139, 92, 246, 1);
+}
+
+.categoryBadgeGray {
+  border: 0.917px solid #E5E7EB;
+  background: #F3F4F6;
+  color: rgba(31, 41, 55, 1);
+}
+
+.categoryBadgeOrange {
+  border: 0.917px solid #FED7AA;
+  background: #FFEDD5;
+  color: rgba(194, 65, 12, 1);
+}
+
+.categoryBadgeBlue2 {
+  border: 0.917px solid #DBEAFE;
+  background: #DBEAFE;
+  color: rgba(29, 78, 216, 1);
+}
+
+.date {
+  color: #1F2937;
+  font-family: "Inter", sans-serif;
+  font-size: 11.004px;
+  font-weight: 700;
+  line-height: 14.672px;
+}
+
+.textContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  min-height: 0;
+}
+
+.title {
+  color: #111827;
+  font-family: "SF Pro", sans-serif;
+  font-size: 18.339px;
+  font-weight: 700;
+  line-height: 25.217px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 50.434px;
+  height: 50.434px;
+}
+
+.titleLink {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.titleLink:hover {
+  opacity: 0.8;
+}
+
+.description {
+  color: #1F2937;
+  font-family: "SF Pro", sans-serif;
+  font-size: 12.838px;
+  font-weight: 510;
+  line-height: 18.339px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 55.017px;
+  height: 55.017px;
+}
+
+.readLink {
+  font-family: "SF Pro", sans-serif;
+  font-size: 12.838px;
+  font-weight: 700;
+  line-height: 18.339px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.readLink:hover {
+  opacity: 0.8;
+}
+
+.readLinkBlue1 {
+  color: rgba(29, 78, 216, 1);
+}
+
+.readLinkGreen {
+  color: rgba(21, 128, 61, 1);
+}
+
+.readLinkPurple {
+  color: rgba(139, 92, 246, 1);
+}
+
+.readLinkGray {
+  color: rgba(17, 24, 39, 1);
+}
+
+.readLinkOrange {
+  color: rgba(194, 65, 12, 1);
+}
+
+.readLinkBlue2 {
+  color: rgba(29, 78, 216, 1);
+}
+
+.arrowIcon {
+  width: 13px;
+  height: 11px;
+  flex-shrink: 0;
+}
+
+.arrowIconBlue1 {
+  filter: brightness(0) saturate(100%) invert(25%) sepia(95%) saturate(2000%) hue-rotate(210deg) brightness(0.9) contrast(1.2);
+}
+
+.arrowIconGreen {
+  filter: brightness(0) saturate(100%) invert(35%) sepia(95%) saturate(1000%) hue-rotate(100deg) brightness(0.9) contrast(1.2);
+}
+
+.arrowIconPurple {
+  filter: brightness(0) saturate(100%) invert(50%) sepia(95%) saturate(2000%) hue-rotate(240deg) brightness(1) contrast(1);
+}
+
+.arrowIconGray {
+  filter: brightness(0) saturate(100%) invert(15%) sepia(5%) saturate(500%) hue-rotate(180deg) brightness(0.95) contrast(1);
+}
+
+.arrowIconOrange {
+  filter: brightness(0) saturate(100%) invert(40%) sepia(95%) saturate(2000%) hue-rotate(5deg) brightness(0.9) contrast(1.2);
+}
+
+.arrowIconBlue2 {
+  filter: brightness(0) saturate(100%) invert(25%) sepia(95%) saturate(2000%) hue-rotate(210deg) brightness(0.9) contrast(1.2);
+}
+
+@media (max-width: 640px) {
+  .blogPostCard {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    min-height: 380px;
+  }
+
+  .iconContainer {
+    height: 180px;
+  }
+
+  .contentContainer {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .title {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .description {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
+

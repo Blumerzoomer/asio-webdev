@@ -1,0 +1,19 @@
+.box {
+    background: #ffffff;
+    box-shadow: inset -20px -26px 13px rgba(24, 45, 78, 0.01),
+      inset -11px -14px 11px rgba(24, 45, 78, 0.03),
+      inset -5px -6px 8px rgba(24, 45, 78, 0.06),
+      inset -1px -2px 4px rgba(24, 45, 78, 0.07);
+    backdrop-filter: blur(15.65px);
+    border-radius: 24px;
+    padding: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .box {
+      width: 100% !important;
+      max-width: 100%;
+      height: auto !important;
+    }
+  }
+  

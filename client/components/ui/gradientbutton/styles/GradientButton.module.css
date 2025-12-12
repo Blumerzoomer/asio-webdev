@@ -1,0 +1,118 @@
+.heroButton {
+  width: 188px;
+  height: 64px;
+  border-radius: 214px;
+  border: 1px solid transparent;
+  background: 
+    linear-gradient(rgba(218, 218, 218, 0.05), rgba(218, 218, 218, 0.05)) padding-box,
+    linear-gradient(to right, rgba(245, 207, 255, 0.42), rgba(129, 29, 163, 0.07), rgba(245, 207, 255, 0.42)) border-box;
+  box-shadow: 
+    0 20px 6px 0 rgba(255, 255, 255, 0.01) inset,
+    0 13px 5px 0 rgba(255, 255, 255, 0.07) inset,
+    0 7px 4px 0 rgba(255, 255, 255, 0.23) inset,
+    0 3px 3px 0 rgba(255, 255, 255, 0.40) inset,
+    0 1px 2px 0 rgba(255, 255, 255, 0.46) inset;
+  color: #FFF;
+  font-family: "SF Pro";
+  font-size: 15.106px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 23.498px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  box-sizing: border-box;
+  transition: opacity 0.2s;
+}
+
+.heroButton:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.submitButton {
+  width: 188px;
+  height: 64px;
+  border-radius: 191.708px;
+  border: 0.896px solid rgba(245, 207, 255, 0.42);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(245, 207, 255, 0.42) 0%,
+      rgba(129, 29, 163, 0.07) 50%,
+      rgba(245, 207, 255, 0.42) 100%
+    ),
+    rgba(218, 218, 218, 0.05);
+  box-shadow:
+    inset 0 17.917px 5.375px rgba(255, 255, 255, 0.01),
+    inset 0 11.646px 4.479px rgba(255, 255, 255, 0.07),
+    inset 0 6.271px 3.583px rgba(255, 255, 255, 0.23),
+    inset 0 2.688px 2.688px rgba(255, 255, 255, 0.40),
+    inset 0 0.896px 1.792px rgba(255, 255, 255, 0.46);
+  color: #FFF;
+  font-family: "SF Pro";
+  font-size: 15.106px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 23.498px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+
+.submitButton:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ctaButton {
+  min-width: 114px;
+  align-self: center;
+  border-radius: 191.708px;
+  border: 0.896px solid rgba(245, 207, 255, 0.42);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(245, 207, 255, 0.42) 0%,
+      rgba(129, 29, 163, 0.07) 50%,
+      rgba(245, 207, 255, 0.42) 100%
+    ),
+    rgba(218, 218, 218, 0.05);
+  box-shadow: 
+    0 17.917px 5.375px 0 rgba(255, 255, 255, 0.01) inset,
+    0 11.646px 4.479px 0 rgba(255, 255, 255, 0.07) inset,
+    0 6.271px 3.583px 0 rgba(255, 255, 255, 0.23) inset,
+    0 2.688px 2.688px 0 rgba(255, 255, 255, 0.40) inset,
+    0 0.896px 1.792px 0 rgba(255, 255, 255, 0.46) inset;
+  color: #FFF;
+  font-family: "SF Pro";
+  font-size: 15.106px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 23.498px;
+  padding: 16px 17px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.ctaButton:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.ctaButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+

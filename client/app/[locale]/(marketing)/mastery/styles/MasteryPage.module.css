@@ -1,0 +1,61 @@
+.heroTitle {
+  font-weight: 700;
+  background: linear-gradient(270deg, #000000 61.58%, #D3D3D3 100%), #000000;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heroParagraph {
+  font-weight: 400;
+  background: linear-gradient(270deg, #000000 61.58%, #D3D3D3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heroSpan {
+  background: linear-gradient(270deg, #000000 61.58%, #D3D3D3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@media (max-width: 780px) {
+  .heroTitle {
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 23px;
+    background: linear-gradient(270deg, #D3D3D3 4.19%, #000000 30.31%, #000000 67.4%, #D3D3D3 94.72%), #000000;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .heroParagraph {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    background: linear-gradient(270deg, #D3D3D3 4.19%, #000000 30.31%, #000000 67.4%, #D3D3D3 94.72%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .heroSpan {
+    font-size: 16px;
+    line-height: 19px;
+    background: linear-gradient(270deg, #D3D3D3 4.19%, #000000 30.31%, #000000 67.4%, #D3D3D3 94.72%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+.whyMasterySection {
+  background: linear-gradient(180deg, #FFFFFF -9.33%, #FAF4FF 100%);
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 46px 47px 131.2px rgba(86, 9, 148, 0.07);
+  border-radius: 55px;
+}
+

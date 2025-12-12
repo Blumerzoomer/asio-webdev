@@ -1,0 +1,41 @@
+.container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.container::before,
+.container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.container::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+}
+
+.container::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+}
+
+.swiper {
+  width: 100%;
+  height: auto;
+  padding: 0 45px;
+  display: flex;
+}
+
+.slide {
+  width: 256px !important;
+  height: 60px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+

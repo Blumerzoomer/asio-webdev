@@ -1,0 +1,92 @@
+.container {
+  scroll-behavior: smooth;
+}
+
+.container,
+.container * {
+  font-family: "SF Pro", sans-serif !important;
+}
+
+.lastUpdated {
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 15.2px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24.32px;
+}
+
+.cookiePolicyHeading {
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 48px;
+  letter-spacing: -0.8px;
+}
+
+.paragraph {
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 15.2px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24.32px;
+}
+
+.sectionHeading {
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.container a[href^="#"] {
+  scroll-behavior: smooth;
+  transition: color 0.2s ease;
+}
+
+.section {
+  scroll-margin-top: 100px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.styledContainer {
+  width: 814px;
+  height: 663.155px;
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  background: #F8FAFC;
+  padding: 50px;
+}
+
+.appendixMainHeading {
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.appendixHeading {
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 15.2px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24.32px;
+}
+
+.appendixParagraph {
+  color: #000;
+  font-family: "SF Pro", sans-serif;
+  font-size: 15.2px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24.32px;
+}
+

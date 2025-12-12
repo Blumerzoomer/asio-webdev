@@ -1,0 +1,75 @@
+.button {
+  width: 260.06px;
+  height: 63.57px;
+  background: #be98ff;
+  border-radius: 214px;
+  border: none;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 37px;
+  letter-spacing: -0.46px;
+  color: #ffffff;
+  filter: drop-shadow(0px 13px 13px rgba(243, 224, 255, 0.17))
+    drop-shadow(-6px 47px 19px rgba(135, 82, 142, 0.02))
+    drop-shadow(-3px 26px 16px rgba(135, 82, 142, 0.05))
+    drop-shadow(-1px 12px 12px rgba(135, 82, 142, 0.09))
+    drop-shadow(0px 3px 7px rgba(135, 82, 142, 0.1));
+  box-shadow: inset -10px -92px 26px rgba(255, 255, 255, 0.01),
+    inset -6px -59px 24px rgba(255, 255, 255, 0.08),
+    inset -4px -33px 20px rgba(255, 255, 255, 0.27),
+    inset -2px -15px 15px rgba(255, 255, 255, 0.46),
+    inset 0px -4px 8px rgba(255, 255, 255, 0.54);
+  transition: opacity 0.2s;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.button:active {
+  opacity: 0.8;
+}
+
+.buttonDefault {
+  background: rgba(156, 195, 255, 0.09);
+  border: 1px solid #eef7ff;
+  color: #000000;
+  box-shadow: 14px 30px 66.6px rgba(0, 0, 0, 0.11),
+    inset 436px -172px 131px rgba(255, 255, 255, 0.01),
+    inset 279px -110px 120px rgba(255, 255, 255, 0.05),
+    inset 157px -62px 101px rgba(255, 255, 255, 0.18),
+    inset 70px -28px 75px rgba(255, 255, 255, 0.31),
+    inset 17px -7px 41px rgba(255, 255, 255, 0.36);
+  backdrop-filter: blur(10.3px);
+  filter: none;
+}
+
+.buttonDefault:hover {
+  opacity: 0.95;
+}
+
+.buttonDefault:active {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .button {
+    width: 166.78px;
+    height: 40.77px;
+    font-size: 13.4957px;
+    line-height: 24px;
+    letter-spacing: -0.295016px;
+    border-radius: 137.246px;
+    filter: drop-shadow(0px 8.3374px 8.3374px rgba(243, 224, 255, 0.17))
+      drop-shadow(-3.84803px 30.1429px 12.1854px rgba(135, 82, 142, 0.02))
+      drop-shadow(-1.92402px 16.6748px 10.2614px rgba(135, 82, 142, 0.05))
+      drop-shadow(-0.641338px 7.69606px 7.69606px rgba(135, 82, 142, 0.09))
+      drop-shadow(0px 1.92402px 4.48937px rgba(135, 82, 142, 0.1));
+    box-shadow: inset -6.41338px -59.0031px 16.6748px rgba(255, 255, 255, 0.01),
+      inset -3.84803px -37.839px 15.3921px rgba(255, 255, 255, 0.08),
+      inset -2.56535px -21.1642px 12.8268px rgba(255, 255, 255, 0.27),
+      inset -1.28268px -9.62008px 9.62008px rgba(255, 255, 255, 0.46),
+      inset 0px -2.56535px 5.13071px rgba(255, 255, 255, 0.54);
+  }
+}

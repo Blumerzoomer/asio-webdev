@@ -1,0 +1,113 @@
+.footer {
+  position: relative;
+  width: 100%;
+  background: white;
+  flex-shrink: 0;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.08) 15%, rgba(0, 0, 0, 0.3) 45%, #000000 50%, rgba(0, 0, 0, 0.3) 55%, rgba(0, 0, 0, 0.08) 85%, transparent 100%);
+  z-index: 1;
+}
+
+.footer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 1px;
+  background: #3b82f6;
+  z-index: 1;
+}
+
+.footerBottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.bottomSection {
+  position: relative;
+}
+
+.bottomSection::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.08) 15%, rgba(0, 0, 0, 0.3) 45%, #000000 50%, rgba(0, 0, 0, 0.3) 55%, rgba(0, 0, 0, 0.08) 85%, transparent 100%);
+}
+
+.bankFooter {
+  position: relative;
+  width: 100%;
+  background: #000000;
+  flex-shrink: 0;
+  color: #fff;
+  border-top: 1px solid #fff;
+}
+
+.bankBottomSection {
+  position: relative;
+}
+
+.bankBottomSection::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #fff 50%, rgba(255, 255, 255, 0) 100%);
+}
+
+.bankHeader {
+  color: #fff;
+  font-family: "SF Pro", sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 510;
+  line-height: 24px;
+  margin-bottom: 16px;
+}
+
+.bankLink {
+  display: block;
+  color: #fff;
+  font-family: "SF Pro", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 274;
+  line-height: 24px;
+  cursor: default;
+  transition: opacity 0.3s ease;
+}
+
+.bankLink:hover {
+  opacity: 0.7;
+}
+
+.bankCopyright {
+  color: #fff;
+  font-family: "SF Pro", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.whiteFilter {
+  filter: brightness(0) invert(1);
+}

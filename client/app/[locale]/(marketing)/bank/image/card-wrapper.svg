@@ -1,0 +1,19 @@
+<svg width="318" height="201" viewBox="0 0 318 201" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_249_250)">
+<rect width="318" height="201" rx="16" fill="black" fill-opacity="0.2"/>
+</g>
+<rect x="0.5" y="0.5" width="317" height="200" rx="15.5" stroke="white" stroke-opacity="0.05"/>
+<defs>
+<filter id="filter0_i_249_250" x="0" y="0" width="318" height="201" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="erode" in="SourceAlpha" result="effect1_innerShadow_249_250"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_249_250"/>
+</filter>
+</defs>
+</svg>

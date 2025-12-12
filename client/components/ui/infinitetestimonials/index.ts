@@ -1,0 +1,5 @@
+export { InfiniteTestimonials } from './InfiniteTestimonials';
+
+
+
+

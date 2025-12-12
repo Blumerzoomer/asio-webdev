@@ -1,0 +1,30 @@
+.card {
+  position: relative;
+  width: 461px;
+  min-height: 445px;
+  background: rgba(156, 195, 255, 0.09);
+  border: 1px solid #eef7ff;
+  box-shadow: 14px 30px 66.6px rgba(0, 0, 0, 0.11),
+    inset 436px -172px 131px rgba(255, 255, 255, 0.01),
+    inset 279px -110px 120px rgba(255, 255, 255, 0.05),
+    inset 157px -62px 101px rgba(255, 255, 255, 0.18),
+    inset 70px -28px 75px rgba(255, 255, 255, 0.31),
+    inset 17px -7px 41px rgba(255, 255, 255, 0.36);
+  backdrop-filter: blur(10.3px);
+  border-radius: 27px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  overflow: visible;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    max-width: 461px;
+    height: auto;
+    min-height: auto;
+  }
+}

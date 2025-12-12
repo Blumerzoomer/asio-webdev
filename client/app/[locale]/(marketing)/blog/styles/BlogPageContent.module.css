@@ -1,0 +1,150 @@
+.articleCard {
+  box-shadow: 15px 15px 30px 0 rgba(7, 36, 141, 0.08);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.articleCardVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gradientBackground {
+  background: linear-gradient(135deg, #E9D5FF 0%, #FFF 100%);
+}
+
+.readMoreButton {
+  box-shadow: 0 -15px 33.7px 0 #B774FF inset, 0 7.336px 27.509px 0 rgba(168, 85, 247, 0.30);
+}
+
+.newsletterInput {
+  border: 0.917px solid rgba(255, 255, 255, 0.80);
+  box-shadow: 1.834px 1.834px 10.9px 0.917px rgba(0, 0, 0, 0.07) inset;
+  backdrop-filter: blur(3.6678805351257324px);
+}
+
+.newsletterButton {
+  box-shadow: 0 7.336px 14.9px 0 rgba(52, 3, 44, 0.10), 0 -10px 22.4px 0 #FFF inset;
+}
+
+.funnelContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px;
+  box-sizing: border-box;
+  min-height: 0;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .funnelContainer {
+    padding: 16px;
+    gap: 8px;
+    height: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .funnelContainer {
+    padding: 24px;
+    gap: 12px;
+    height: 100%;
+  }
+}
+
+.funnelBlockLarge {
+  width: 100%;
+  max-width: 280px;
+  height: 32px;
+  min-height: 32px;
+  border-radius: 6.74px;
+  background: #9151F2;
+  flex-shrink: 0;
+}
+
+.funnelConnector1 {
+  width: 4px;
+  height: 8px;
+  min-height: 8px;
+  border-radius: 6.74px;
+  background: linear-gradient(180deg, #9151F2 0%, #BE94FF 100%);
+  flex-shrink: 0;
+}
+
+.funnelBlockMedium {
+  width: 100%;
+  max-width: 200px;
+  height: 32px;
+  min-height: 32px;
+  border-radius: 6.74px;
+  background: #BE94FF;
+  flex-shrink: 0;
+}
+
+.funnelConnector2 {
+  width: 4px;
+  height: 8px;
+  min-height: 8px;
+  border-radius: 6.74px;
+  background: linear-gradient(180deg, #BE94FF 0%, #EDE2FF 100%);
+  flex-shrink: 0;
+}
+
+.funnelBlockSmall {
+  width: 100%;
+  max-width: 115px;
+  height: 32px;
+  min-height: 32px;
+  border-radius: 6.74px;
+  background: #EDE2FF;
+  flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+  .funnelBlockLarge {
+    max-width: 310px;
+    height: 50px;
+  }
+
+  .funnelConnector1 {
+    width: 5px;
+    height: 15px;
+  }
+
+  .funnelBlockMedium {
+    max-width: 220px;
+    height: 50px;
+  }
+
+  .funnelConnector2 {
+    width: 5px;
+    height: 15px;
+  }
+
+  .funnelBlockSmall {
+    max-width: 125px;
+    height: 50px;
+  }
+}
+
+@media (min-width: 768px) {
+  .funnelBlockLarge {
+    max-width: 339px;
+    height: 53.917px;
+  }
+
+  .funnelBlockMedium {
+    max-width: 241.95px;
+    height: 53.917px;
+  }
+
+  .funnelBlockSmall {
+    max-width: 136.813px;
+    height: 53.917px;
+  }
+}
+

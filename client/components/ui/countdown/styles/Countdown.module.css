@@ -1,0 +1,80 @@
+.countdownContainer {
+  border-radius: 20px;
+  border: 1px solid #E5E7EB;
+  background: #FFF;
+  box-shadow: 4px 4px 3.9px 0 rgba(0, 16, 134, 0.04);
+  padding: 7px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 180px;
+}
+
+.countdownLabel {
+  color: #111827;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 590;
+  line-height: 19.327px; /* 148.668% */
+  letter-spacing: -0.311px;
+}
+
+.countdownNumbers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.countdownItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.number {
+  color: #111827;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 27.61px; /* 110.439% */
+  letter-spacing: -0.621px;
+}
+
+.label {
+  color: #000;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 510;
+  line-height: 11.044px; /* 138.049% */
+  letter-spacing: 0.414px;
+  text-transform: uppercase;
+}
+
+.separator {
+  color: #000;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 16.566px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 27.61px; /* вирівняти з висотою числа */
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .countdownContainer {
+    width: 100%;
+    max-width: 280px;
+  }
+}

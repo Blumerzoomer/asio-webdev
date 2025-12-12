@@ -1,0 +1,665 @@
+.cardWrapper {
+  width: 100%;
+  max-width: 508px;
+  height: 660px;
+  perspective: 1000px;
+  margin: 0 auto;
+  cursor: pointer;
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.cardInner.flipped {
+  transform: rotateY(180deg);
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  background: #000000;
+  border-radius: 58px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  backface-visibility: hidden;
+}
+
+.cardFront {
+  transform: rotateY(0deg);
+}
+
+.cardBack {
+  transform: rotateY(180deg);
+}
+
+.lightspeed {
+  box-shadow: inset 0px -11px 30.4px rgba(255, 255, 255, 0.74), inset 0px -28px 99.6px #2685FF;
+}
+
+.moneymachine {
+  box-shadow: inset 0px -11px 30.4px rgba(255, 255, 255, 0.74), inset 0px -28px 99.6px #2FCD1B;
+}
+
+.goviral {
+  background: linear-gradient(180deg, rgba(99, 115, 138, 0.67) 0%, #B7B7B7 100%);
+  opacity: 0.7;
+  border: 1px solid #F1F5F9;
+  box-shadow: 0px 11px 45.9px 8px rgba(0, 0, 0, 0.13), inset 0px -30px 116px rgba(255, 255, 255, 0.69);
+  border-radius: 42.3092px;
+}
+
+.showtime {
+  background: linear-gradient(180deg, rgba(99, 115, 138, 0.67) 0%, #B7B7B7 100%);
+  opacity: 0.7;
+  border: 1px solid #F1F5F9;
+  box-shadow: 0px 11px 45.9px 8px rgba(0, 0, 0, 0.13), inset 0px -30px 116px rgba(255, 255, 255, 0.69);
+  border-radius: 42.3092px;
+}
+
+.lightspeedBack {
+  background: radial-gradient(100% 100% at 50% 0%, rgba(72, 125, 239, 0.95) 0%, rgba(161, 198, 246, 0.95) 100%);
+  border: 1.36115px solid rgba(101, 167, 255, 0.59);
+  box-shadow: 0px 27.2231px 68.0577px rgba(72, 125, 239, 0.15), inset 0px -19px 71.7px #5F94E0;
+  backdrop-filter: blur(16.3338px);
+  border-radius: 43.5569px;
+}
+
+.moneymachineBack {
+  background: radial-gradient(100% 100% at 50% 0%, rgba(18, 168, 73, 0.95) 0%, rgba(127, 208, 153, 0.95) 100%), rgba(255, 255, 255, 0.95);
+  border: 1.36115px solid rgba(121, 255, 167, 0.29);
+  box-shadow: 0px 27.2231px 68.0577px rgba(18, 168, 73, 0.15), inset 0px -19px 71.7px #21B552;
+  backdrop-filter: blur(16.3338px);
+  border-radius: 43.5569px;
+}
+
+.goviralBack {
+  background: radial-gradient(124.47% 124.47% at 50% 98.4%, rgba(248, 27, 107, 0) 29.81%, rgba(255, 0, 251, 0.36) 100%), rgba(255, 255, 255, 0.01);
+  border: 1.36115px solid rgba(255, 130, 76, 0.36);
+  box-shadow: 0px 27.2231px 68.0577px rgba(255, 130, 76, 0.15), inset 0px -19px 73.4px rgba(255, 121, 76, 0.88);
+  backdrop-filter: blur(16.3338px);
+  border-radius: 43.5569px;
+  opacity: 1;
+}
+
+.chatproBack {
+  background: radial-gradient(120.67% 120.67% at 50% 100%, rgba(255, 199, 199, 0) 18%, rgba(112, 229, 237, 0.99) 100%), rgba(255, 255, 255, 0.01);
+  border: 1.36115px solid rgba(155, 230, 228, 0.46);
+  box-shadow: 0px 27.2231px 68.0577px rgba(155, 230, 228, 0.15), inset 0px -22px 63.6px rgba(244, 51, 103, 0.97);
+  backdrop-filter: blur(16.3338px);
+  border-radius: 43.5569px;
+  opacity: 1;
+}
+
+.showtimeBack {
+  background: radial-gradient(120.67% 120.67% at 50% 100%, rgba(255, 199, 199, 0) 18%, rgba(112, 229, 237, 0.99) 100%), rgba(255, 255, 255, 0.01);
+  border: 1.36115px solid rgba(155, 230, 228, 0.46);
+  box-shadow: 0px 27.2231px 68.0577px rgba(155, 230, 228, 0.15), inset 0px -22px 63.6px rgba(244, 51, 103, 0.97);
+  backdrop-filter: blur(16.3338px);
+  border-radius: 43.5569px;
+  opacity: 1;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.icon {
+  object-fit: contain;
+}
+
+.backContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+  color: #FFFFFF;
+  padding: 20px;
+}
+
+.backTitle {
+  font-size: 36px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.backDescription {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #E5E7EB;
+  max-width: 400px;
+}
+
+.lightspeedBackContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  gap: 20px;
+}
+
+
+.lightspeedBackContent h4 {
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24.5008px;
+  line-height: 38px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.goviralBack h4,
+.chatproBack h4,
+.showtimeBack h4 {
+  color: #000000;
+}
+
+.goviralBack > article > :first-child span {
+  font-family: "SF Pro", sans-serif;
+  font-weight: 700;
+  font-size: 23.1396px;
+  line-height: 28px;
+  background: linear-gradient(90deg, #FF824C 0%, #000000 104.17%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.chatproBack > article > :first-child span {
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 23.1396px;
+  line-height: 28px;
+  background: linear-gradient(90deg, #4ED3FF 9.01%, #000000 69.11%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.showtimeBack > article > :first-child span {
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 23.1396px;
+  line-height: 28px;
+  background: linear-gradient(90deg, #4ED3FF 9.01%, #000000 69.11%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.lightspeedBackContent p span {
+  color: #1E47FF;
+}
+
+.lightspeedBackContent > :first-child span {
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 23.1396px;
+  line-height: 28px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, #5379FF 0%, #000000 104.17%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.moneymachineBack > article > :first-child span {
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 23.1396px;
+  line-height: 28px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, #16A34A 0%, #000000 104.17%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.lightspeedBackContent > :last-child {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headingWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.headingLine {
+  display: inline-block;
+  white-space: normal;
+  font-family: "SF Pro", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 34px;
+  color: #FFFFFF;
+}
+
+
+.headingLine span {
+  color: #1E47FF;
+}
+
+.moneymachineBack .headingLine span {
+  color: #83FFB1;
+}
+
+.goviralBack .headingLine {
+  color: #000000;
+}
+
+.goviralBack .headingLine span {
+  color: #FF824C;
+}
+
+.goviralBack .lightspeedBackContent p {
+  color: #000000 !important;
+}
+
+.goviralBack .lightspeedBackContent li {
+  color: #000000 !important;
+}
+
+.chatproBack .headingLine {
+  color: #000000;
+}
+
+.chatproBack .headingLine span {
+  color: #4ED3FF;
+}
+
+.chatproBack .lightspeedBackContent p {
+  color: #000000 !important;
+}
+
+.chatproBack .lightspeedBackContent li {
+  color: #000000 !important;
+}
+
+.showtimeBack .headingLine {
+  color: #000000;
+}
+
+.showtimeBack .headingLine span {
+  color: #4ED3FF;
+}
+
+.showtimeBack .lightspeedBackContent p {
+  color: #000000 !important;
+}
+
+.showtimeBack .lightspeedBackContent li {
+  color: #000000 !important;
+}
+
+.lightspeedBackContent p:first-of-type span {
+  color: #487DEF;
+}
+
+.lightspeedBackContent p:last-of-type {
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 19.0561px;
+  line-height: 31px;
+  display: flex;
+  align-items: flex-start;
+  color: #FFFFFF;
+  margin: 0;
+  width: 100%;
+  min-height: auto;
+}
+
+.lightspeedBack .lightspeedBackContent p:last-of-type {
+  color: #000000;
+}
+
+.moneymachineBack .lightspeedBackContent p:last-of-type {
+  color: #000000;
+}
+
+.lightspeedBackContent ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-height: auto;
+}
+
+.lightspeedBackContent li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 19.0561px;
+  line-height: 27px;
+  color: #FFFFFF;
+  min-height: 28px;
+  white-space: normal;
+}
+
+.lightspeedBack .lightspeedBackContent li {
+  color: #000000;
+}
+
+.moneymachineBack .lightspeedBackContent li {
+  color: #000000;
+}
+
+
+.lightspeedBack button {
+  width: 265.42px;
+  height: 65.34px;
+  filter: drop-shadow(0px 17.695px 17.695px #82B8FF);
+  background: #7EB5FF;
+  box-shadow: inset -13.6115px -125.226px 35.39px rgba(255, 255, 255, 0.05), 
+              inset -8.16692px -80.308px 32.6677px rgba(255, 255, 255, 0.12), 
+              inset -5.44461px -44.9181px 27.2231px rgba(255, 255, 255, 0.22), 
+              inset -2.72231px -20.4173px 20.4173px rgba(255, 255, 255, 0.35), 
+              inset 0px -5.44461px 10.8892px rgba(255, 255, 255, 0.42),
+              inset 0px 27.2231px 8.16692px rgba(255, 255, 255, 0.05), 
+              inset 0px 17.695px 6.80577px rgba(255, 255, 255, 0.12), 
+              inset 0px 9.52807px 5.44461px rgba(255, 255, 255, 0.22), 
+              inset 0px 4.08346px 4.08346px rgba(255, 255, 255, 0.35), 
+              inset 0px 1.36115px 2.72231px rgba(255, 255, 255, 0.42);
+  border-radius: 291.287px;
+  border: none;
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 21.7785px;
+  line-height: 33px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.lightspeedBack button:hover {
+  transform: scale(1.05);
+}
+
+.lightspeedBack button:active {
+  transform: scale(0.98);
+}
+
+.lightspeedBackContent button {
+  width: 265.42px;
+  height: 65.34px;
+  background: rgba(218, 218, 218, 0.05);
+  box-shadow: inset 0px 27.2231px 8.16692px rgba(255, 255, 255, 0.05), 
+              inset 0px 17.695px 6.80577px rgba(255, 255, 255, 0.12), 
+              inset 0px 9.52807px 5.44461px rgba(255, 255, 255, 0.22), 
+              inset 0px 4.08346px 4.08346px rgba(255, 255, 255, 0.35), 
+              inset 0px 1.36115px 2.72231px rgba(255, 255, 255, 0.42),
+              inset -13.6115px -125.226px 35.39px rgba(255, 255, 255, 0.05), 
+              inset -8.16692px -80.308px 32.6677px rgba(255, 255, 255, 0.12), 
+              inset -5.44461px -44.9181px 27.2231px rgba(255, 255, 255, 0.22), 
+              inset -2.72231px -20.4173px 20.4173px rgba(255, 255, 255, 0.35), 
+              inset 0px -5.44461px 10.8892px rgba(255, 255, 255, 0.42);
+  border-radius: 291.287px;
+  border: none;
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 21.7785px;
+  line-height: 33px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.lightspeedBackContent button:hover {
+  transform: scale(1.05);
+}
+
+.lightspeedBackContent button:active {
+  transform: scale(0.98);
+}
+
+.moneymachineBack button {
+  width: 265.42px;
+  height: 65.34px;
+  filter: drop-shadow(0px 17.695px 17.695px rgba(69, 195, 112, 0.4));
+  background: #45C370;
+  box-shadow: inset -13.6115px -125.226px 35.39px rgba(255, 255, 255, 0.05), 
+              inset -8.16692px -80.308px 32.6677px rgba(255, 255, 255, 0.12), 
+              inset -5.44461px -44.9181px 27.2231px rgba(255, 255, 255, 0.22), 
+              inset -2.72231px -20.4173px 20.4173px rgba(255, 255, 255, 0.35), 
+              inset 0px -5.44461px 10.8892px rgba(255, 255, 255, 0.42),
+              inset 0px 27.2231px 8.16692px rgba(255, 255, 255, 0.05), 
+              inset 0px 17.695px 6.80577px rgba(255, 255, 255, 0.12), 
+              inset 0px 9.52807px 5.44461px rgba(255, 255, 255, 0.22), 
+              inset 0px 4.08346px 4.08346px rgba(255, 255, 255, 0.35), 
+              inset 0px 1.36115px 2.72231px rgba(255, 255, 255, 0.42);
+  border-radius: 291.287px;
+  border: none;
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 21.7785px;
+  line-height: 33px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.moneymachineBack button:hover {
+  transform: scale(1.05);
+}
+
+.moneymachineBack button:active {
+  transform: scale(0.98);
+}
+
+.goviralBack button,
+.chatproBack button,
+.showtimeBack button {
+  width: 265.42px;
+  height: 65.34px;
+  background: #FFFFFF;
+  box-shadow: 19px 26px 30px -19px rgba(0,0,0,0.75),
+              inset 0px -85px 24px rgba(176, 176, 176, 0.01), 
+              inset 0px -55px 22px rgba(176, 176, 176, 0.06), 
+              inset 0px -31px 18px rgba(176, 176, 176, 0.2), 
+              inset 0px -14px 14px rgba(176, 176, 176, 0.34), 
+              inset 0px -3px 8px rgba(176, 176, 176, 0.39);
+  -webkit-box-shadow: 19px 26px 30px -19px rgba(0,0,0,0.75),
+                       inset 0px -85px 24px rgba(176, 176, 176, 0.01), 
+                       inset 0px -55px 22px rgba(176, 176, 176, 0.06), 
+                       inset 0px -31px 18px rgba(176, 176, 176, 0.2), 
+                       inset 0px -14px 14px rgba(176, 176, 176, 0.34), 
+                       inset 0px -3px 8px rgba(176, 176, 176, 0.39);
+  -moz-box-shadow: 19px 26px 30px -19px rgba(0,0,0,0.75),
+                   inset 0px -85px 24px rgba(176, 176, 176, 0.01), 
+                   inset 0px -55px 22px rgba(176, 176, 176, 0.06), 
+                   inset 0px -31px 18px rgba(176, 176, 176, 0.2), 
+                   inset 0px -14px 14px rgba(176, 176, 176, 0.34), 
+                   inset 0px -3px 8px rgba(176, 176, 176, 0.39);
+  border-radius: 291.287px;
+  border: none;
+  font-family: "SF Pro", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 21.7785px;
+  line-height: 33px;
+  color: #000000;
+  cursor: pointer;
+  transition: transform 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.goviralBack button:hover,
+.chatproBack button:hover,
+.showtimeBack button:hover {
+  transform: scale(1.05);
+}
+
+.goviralBack button:active,
+.chatproBack button:active,
+.showtimeBack button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 640px) {
+  .cardWrapper {
+    width: 340px;
+    height: 430px;
+  }
+  
+  .card {
+    padding: 24px;
+  }
+  
+  .backTitle {
+    font-size: 24px;
+  }
+  
+  .backDescription {
+    font-size: 14px;
+  }
+
+  .lightspeedBackContent {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .lightspeedBackContent h4 {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .lightspeedBackContent > :first-child {
+    gap: 8px;
+  }
+
+  .lightspeedBackContent > :first-child span {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .headingWrapper {
+    padding: 12px 16px;
+    gap: 8px;
+  }
+
+  .headingLine {
+    font-size: 16px;
+    line-height: 24px;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+
+  .lightspeedBackContent p:first-of-type {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .lightspeedBackContent p:last-of-type {
+    font-size: 12px;
+    line-height: 18px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .lightspeedBackContent ul {
+    width: 100%;
+    max-width: 100%;
+    gap: 8px;
+  }
+
+  .lightspeedBackContent li {
+    font-size: 12px;
+    line-height: 18px;
+    height: auto;
+    white-space: normal;
+  }
+
+  .lightspeedBackContent > :last-child {
+    width: 100%;
+    max-width: 100%;
+    gap: 12px;
+  }
+
+  .lightspeedBack button,
+  .lightspeedBackContent button,
+  .moneymachineBack button {
+    width: 100%;
+    max-width: 220px;
+    height: 50px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .goviralBack button,
+  .chatproBack button,
+  .showtimeBack button {
+    width: 100%;
+    max-width: 220px;
+    height: 50px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .moneymachineBack > article > :first-child span {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .goviralBack > article > :first-child span,
+  .chatproBack > article > :first-child span,
+  .showtimeBack > article > :first-child span {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}

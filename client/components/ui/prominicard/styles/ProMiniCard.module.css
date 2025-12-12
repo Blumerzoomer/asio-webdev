@@ -1,0 +1,41 @@
+.proMiniCard {
+  width: 560px;
+  max-width: 100%;
+  min-height: 710px;
+  background: radial-gradient(100% 100% at 50% 0%, rgba(72, 125, 239, 0.95) 0%, rgba(161, 198, 246, 0.95) 100%);
+  border: 1px solid rgba(101, 167, 255, 0.59);
+  box-shadow: 0 27.2231px 68.0577px rgba(72, 125, 239, 0.15),
+              inset 0 -19px 71.7px #5F94E0;
+  backdrop-filter: blur(16.3338px);
+  border-radius: 32px;
+  box-sizing: border-box;
+}
+
+.proMiniCardGreen {
+  width: 560px;
+  max-width: 100%;
+  min-height: 710px;
+  background: radial-gradient(100% 100% at 50% 0%, rgba(18, 168, 73, 0.95) 0%, rgba(127, 208, 153, 0.95) 100%), rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(121, 255, 167, 0.29);
+  box-shadow: 0 27.223px 68.058px 0 rgba(18, 168, 73, 0.15), 0 -19px 71.7px 0 #21B552 inset;
+  backdrop-filter: blur(16.333839416503906px);
+  border-radius: 32px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .proMiniCard,
+  .proMiniCardGreen {
+    width: 100%;
+    min-height: auto;
+    border-radius: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .proMiniCard,
+  .proMiniCardGreen {
+    border-radius: 20px;
+  }
+}
+

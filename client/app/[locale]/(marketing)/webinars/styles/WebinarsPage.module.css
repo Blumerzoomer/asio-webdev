@@ -1,0 +1,1000 @@
+.heroCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.heroArticle {
+  width: 100%;
+  max-width: 540px;
+  min-height: 300px;
+  border-radius: 25px;
+  background: #fff;
+  box-shadow:
+    -17px -17px 26px 0 rgba(83, 135, 183, 0.06) inset,
+    13px 20px 25.7px 0 rgba(63, 81, 181, 0.07);
+  backdrop-filter: blur(10px);
+  padding: 34px;
+  display: flex;
+}
+
+.heroTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 25.849px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 31.019px; /* 120% */
+}
+
+.heroDescription {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 15.51px;
+  font-style: normal;
+  font-weight: 510;
+  line-height: 24.126px; /* 155.556% */
+}
+
+.heroButton {
+  color: #fff;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 15.51px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24.126px; /* 155.556% */
+  border-radius: 8615.564px;
+  background: radial-gradient(148.77% 90.68% at 6.1% -0.64%, #b4d8ff 0%, #8db8ff 100%);
+  box-shadow: 0 6.893px 25.849px 0 rgba(96, 165, 250, 0.3);
+  border: none;
+  cursor: pointer;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  width: 100%;
+}
+
+.membersCard {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  min-height: 300px;
+  border-radius: 27.573px;
+  border: 1.723px solid rgba(221, 214, 254, 0.3);
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow:
+    13px 20px 25.7px 0 rgba(63, 81, 181, 0.07),
+    -17px -17px 26px 0 rgba(83, 135, 183, 0.06) inset;
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  overflow: hidden;
+  display: flex;
+}
+
+.membersIconBox {
+  width: 41.359px;
+  height: 41.359px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f3e7ff 0%, #ad8aff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 18px rgba(173, 138, 255, 0.25);
+}
+
+.membersIconBox svg {
+  width: 16px;
+  height: 18px;
+}
+
+.memberPrimaryButton {
+  width: 100%;
+  padding: 11px 0;
+  border-radius: 8615.564px;
+  background: #111827;
+  color: #fff;
+  font-family: "SF Pro";
+  font-size: 15.51px;
+  font-weight: 700;
+  line-height: 24.126px;
+  border: none;
+  box-shadow: 0 8.616px 34.466px -8.616px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.memberSecondaryButton {
+  width: 100%;
+  padding: 11px 0;
+  border-radius: 8615.564px;
+  background: transparent;
+  color: #8b5cf6;
+  font-family: "SF Pro";
+  font-size: 15.51px;
+  font-weight: 700;
+  line-height: 24.126px;
+  border: 1px solid rgba(173, 138, 255, 0.6);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+}
+
+.membersBadge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  pointer-events: none;
+}
+
+.webinarsSection {
+  max-width: 1100px;
+  height: 350px;
+  border-radius: 27.573px;
+  border: 0.862px solid #dcfce7;
+  background: radial-gradient(141.34% 141.34% at 50% 0%, rgba(231, 244, 236, 0.95) 0%, rgba(63, 205, 109, 0.95) 100%);
+  box-shadow:
+    0 27.223px 68.058px 0 rgba(18, 168, 73, 0.34),
+    0 -19px 71.7px 0 rgba(33, 181, 82, 0.6) inset;
+  backdrop-filter: blur(16.333839416503906px);
+  padding: 17px 0 40px 42px;
+}
+
+.dailyWebinarCard {
+  width: 100%;
+  max-width: 480px;
+  min-height: 480px;
+  border-radius: 27.573px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow:
+    13px 20px 25.7px 0 rgba(63, 81, 181, 0.07),
+    -17px -17px 26px 0 rgba(83, 135, 183, 0.06) inset;
+  padding: 30px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dailyTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 20.679px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 27.573px; /* 133.333% */
+}
+
+.dailyDescription {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 13.786px;
+  font-style: normal;
+  font-weight: 510;
+  line-height: 20.679px; /* 150% */
+}
+
+.dailyLink {
+  color: #8b5cf6;
+  font-family: "SF Pro";
+  font-size: 13.786px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 20.679px; /* 150% */
+  max-width: 300px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.dailyList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.dailyListItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 12.063px;
+  font-style: normal;
+  font-weight: 590;
+  line-height: 17.233px; /* 142.857% */
+}
+
+.dailyListItemTitle {
+  font-weight: 700;
+}
+
+.dailyListIcon {
+  display: inline-flex;
+  width: 11px;
+  height: 11px;
+}
+
+.heroLayout {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 80px;
+}
+
+.heroLayout > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.heroLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.heroActions {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.heroVideoWrapper {
+  margin-top: 24px;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+.heroVideoWrapper :global(.videoMonitorContainer) {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  aspect-ratio: 16 / 9;
+}
+
+.heroVideoWrapper :global(.videoMonitorWrapper) {
+  height: 100%;
+}
+
+.heroVideoWrapper :global(.videoMonitorVideo) {
+  width: 100%;
+  height: 100%;
+}
+
+.dailyFooter {
+  margin-top: 20px;
+  color: #111827;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 76.59% */
+}
+
+.dailyFooterAccent {
+  color: #8b5cf6;
+}
+
+.dailyBadge {
+  color: #8b5cf6;
+  font-family: "SF Pro";
+  font-size: 10.34px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 133.333% */
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 8615.564px;
+  background: #ddd6fe;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: fit-content;
+}
+
+.sectionTitle {
+  font-family: "SF Pro";
+}
+
+.pastWebinarsTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 31.019px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 46.529px; /* 150% */
+  letter-spacing: -0.775px;
+}
+
+.upcomingWebinarsSection {
+  border-radius: 27.573px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 9px 18px 34.466px -8.616px rgba(0, 16, 134, 0.1);
+  backdrop-filter: blur(6.893141746520996px);
+  padding: 0 22px;
+}
+
+.upcomingWebinarsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  border-radius: 21px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 9px 18px 34.466px -8.616px rgba(0, 16, 134, 0.1);
+  padding: 7px 7px 7px 25px;
+}
+
+.upcomingWebinarsTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 31.019px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 46.529px; /* 150% */
+  letter-spacing: -0.775px;
+  margin: 0;
+}
+
+.upcomingWebinarsTable {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+.upcomingWebinarsTable th:first-child,
+.upcomingWebinarsTable td:first-child {
+  text-align: left;
+}
+
+.upcomingWebinarsTable th:nth-child(2),
+.upcomingWebinarsTable td:nth-child(2) {
+  text-align: left;
+}
+
+.upcomingWebinarsTable th:nth-child(3),
+.upcomingWebinarsTable td:nth-child(3) {
+  text-align: right;
+}
+
+.upcomingWebinarsTable th:last-child,
+.upcomingWebinarsTable td:last-child {
+  text-align: right;
+}
+
+.tableHeader {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tableHeaderCell {
+  color: #111827;
+  text-align: right;
+  font-family: "SF Pro";
+  font-size: 10.34px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 133.333% */
+  letter-spacing: 0.517px;
+  text-transform: uppercase;
+  padding: 22px 0;
+}
+
+.tableHeaderCell:first-child {
+  text-align: left;
+}
+
+.tableRow {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.tableCell {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 13.786px;
+  font-style: normal;
+  line-height: normal;
+  padding: 16px 0;
+  vertical-align: middle;
+  text-align: left;
+}
+
+.tableCell:first-child {
+  font-weight: 700;
+}
+
+.tableCell:nth-child(2) {
+  font-weight: 590;
+}
+
+.tableCell:nth-child(3) {
+  text-align: right;
+}
+
+.tableCell:last-child {
+  text-align: right;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-family: "SF Pro";
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.statusFree {
+  background: #d1fae5;
+  color: #15803d;
+  font-family: "SF Pro";
+  font-size: 10.34px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 133.333% */
+  letter-spacing: 0.258px;
+  text-transform: uppercase;
+}
+
+.statusMembers {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.actionButton {
+  border-radius: 8px;
+  font-family: "SF Pro";
+  font-weight: 600;
+  border: 1px solid;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.actionButton:hover {
+  opacity: 0.8;
+}
+
+.buttonRegister {
+  width: 90px;
+  height: 32px;
+  border-radius: 8615.564px;
+  border: 0.862px solid #d1d5db;
+  background: #fff;
+  box-shadow: 0 0.862px 1.723px 0 rgba(0, 0, 0, 0.05);
+  color: #111827;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 12.063px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 17.233px; /* 142.857% */
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttonJoin {
+  border-radius: 8615.564px;
+  border: 0.862px solid #ddd6fe;
+  background: rgba(221, 214, 254, 0.2);
+  color: #8b5cf6;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 12.063px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 17.233px; /* 142.857% */
+  padding: 8px 16px;
+}
+
+/* Mobile - Card Layout */
+.upcomingWebinarsCards {
+  display: none;
+}
+
+.upcomingWebinarCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.cardRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.cardRow:last-child {
+  margin-bottom: 0;
+}
+
+.cardLabel {
+  color: #6b7280;
+  font-family: "SF Pro";
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.cardValue {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.cardActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .upcomingWebinarsSection {
+    padding: 20px 16px;
+  }
+
+  .upcomingWebinarsHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .upcomingWebinarsTitle {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .upcomingWebinarsTable {
+    display: none;
+  }
+
+  .upcomingWebinarsCards {
+    display: block;
+  }
+}
+
+.webinarCard {
+  width: 350px;
+  height: 170px;
+  border-radius: 20.679px;
+  border-top: 3.447px solid #e9d5ff;
+  border-right: 0.862px solid #e9d5ff;
+  border-bottom: 0.862px solid #e9d5ff;
+  border-left: 0.862px solid #e9d5ff;
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 8.616px 34.466px -8.616px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(6.893141746520996px);
+}
+
+.webinarTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 17.233px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24.126px; /* 140% */
+}
+
+.webinarBadge {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 10.34px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 13.786px; /* 133.333% */
+  text-transform: uppercase;
+  border-radius: 8615.564px;
+  background: #f3f4f6;
+  padding: 4px 8px;
+}
+
+.communityTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 31.019px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 46.529px; /* 150% */
+  letter-spacing: -0.775px;
+  margin: 0;
+}
+
+.communityDescription {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 15.51px;
+  font-style: normal;
+  font-weight: 510;
+  line-height: 25.203px; /* 162.5% */
+  max-width: 490px;
+  margin: 0;
+}
+
+.communityButton {
+  color: #000;
+  text-align: center;
+  font-family: "SF Pro";
+  font-size: 15.51px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24.126px; /* 155.556% */
+  border-radius: 8615.564px;
+  background: #a9ffc8;
+  box-shadow: 0 6.893px 25.849px 0 rgba(74, 222, 128, 0.3);
+  width: 190px;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.communityButton:hover {
+  opacity: 0.9;
+}
+
+.communityContent {
+  flex: 1;
+}
+
+.needGraphicContainer {
+  gap: 0;
+}
+
+.needGraphicTitle {
+  color: #111827;
+  font-family: "SF Pro";
+  font-size: 31.019px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 46.529px; /* 150% */
+  letter-spacing: -0.775px;
+  margin: 0;
+  margin-right: 80px;
+}
+
+.needGraphicImage {
+  width: 350px;
+  height: 280px;
+  margin-top: -30px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .webinarsSection {
+    padding: 20px 0 35px 30px;
+  }
+
+  .needGraphicTitle {
+    font-size: 28px;
+    line-height: 42px;
+    margin-right: 40px;
+  }
+
+  .needGraphicImage {
+    width: 300px;
+    height: 300px;
+    margin-top: -25px;
+  }
+
+  .communityTitle {
+    font-size: 28px;
+    line-height: 42px;
+  }
+
+  .communityDescription {
+    font-size: 14.5px;
+    line-height: 23px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .webinarsSection {
+    padding: 20px 20px 30px 20px;
+    height: auto;
+  }
+
+  .communityContent {
+    width: 100%;
+    align-items: center;
+  }
+
+  .needGraphicTitle {
+    font-size: 22px;
+    line-height: 33px;
+    margin-right: 0;
+    text-align: center;
+  }
+
+  .needGraphicImage {
+    width: 220px;
+    height: 220px;
+    margin-top: -5px;
+  }
+
+  .needGraphicContainer {
+    width: 100%;
+    align-items: center !important;
+    margin-top: 20px;
+  }
+
+  .communityTitle {
+    font-size: 22px;
+    line-height: 33px;
+    text-align: center;
+  }
+
+  .communityDescription {
+    font-size: 14px;
+    line-height: 22px;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .communityButton {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .webinarsSection {
+    padding: 16px 16px 24px 16px;
+  }
+
+  .needGraphicTitle {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .needGraphicImage {
+    width: 200px;
+    height: 200px;
+    margin-top: -3px;
+  }
+
+  .communityTitle {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .communityDescription {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .communityButton {
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .heroCards {
+    gap: 20px;
+  }
+  .heroArticle,
+  .membersCard {
+    max-width: 480px;
+    min-height: 270px;
+    padding: 22px;
+  }
+
+  .heroTitle {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .heroDescription {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .memberPrimaryButton,
+  .memberSecondaryButton {
+    font-size: 14px;
+    line-height: 21px;
+    padding: 10px 0;
+  }
+
+  .membersIconBox {
+    width: 36px;
+    height: 36px;
+  }
+
+  .membersBadge img {
+    width: 90px;
+    height: auto;
+  }
+
+  .heroLayout {
+    flex-direction: column-reverse;
+    align-items: center;
+    margin-top: 60px;
+    gap: 32px;
+  }
+
+  .heroLeft {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .heroActions {
+    justify-content: center;
+  }
+
+  .heroVideoWrapper {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+  }
+
+  .dailyWebinarCard {
+    max-width: 560px;
+    width: 100%;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroCards {
+    gap: 16px;
+  }
+  .heroArticle,
+  .membersCard {
+    width: 100%;
+    max-width: 420px;
+    min-height: 250px;
+    padding: 18px;
+  }
+
+  .heroTitle {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .heroDescription {
+    font-size: 13px;
+    line-height: 19px;
+  }
+
+  .memberPrimaryButton,
+  .memberSecondaryButton {
+    font-size: 13.5px;
+    line-height: 20px;
+    padding: 9px 0;
+  }
+
+  .membersIconBox {
+    width: 32px;
+    height: 32px;
+  }
+
+  .membersBadge {
+    top: 8px;
+    right: 8px;
+  }
+
+  .membersBadge img {
+    width: 80px;
+  }
+
+  .heroActions {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .heroLayout {
+    margin-top: 50px;
+  }
+
+  .heroVideoWrapper {
+    max-width: 480px;
+  }
+
+  .dailyWebinarCard {
+    max-width: 520px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .heroCards {
+    gap: 14px;
+  }
+  .heroArticle,
+  .membersCard {
+    max-width: 100%;
+    min-height: 230px;
+    padding: 16px;
+  }
+
+  .heroTitle {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .heroDescription {
+    font-size: 12.5px;
+    line-height: 18px;
+  }
+
+  .memberPrimaryButton,
+  .memberSecondaryButton {
+    font-size: 12.5px;
+    line-height: 18px;
+    padding: 8px 0;
+  }
+
+  .membersIconBox {
+    width: 30px;
+    height: 30px;
+  }
+
+  .membersIconBox svg {
+    width: 14px;
+    height: 16px;
+  }
+
+  .membersBadge img {
+    width: 72px;
+  }
+
+  .heroVideoWrapper {
+    max-width: 100%;
+  }
+
+  .heroLayout {
+    margin-top: 40px;
+    gap: 20px;
+  }
+
+  .dailyWebinarCard {
+    max-width: 100%;
+    min-height: auto;
+  }
+}
